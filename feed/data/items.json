@@ -1,5 +1,35 @@
 [
   {
+    "id": "ee6929369a0df306082782664acd5a6ad728346f",
+    "title": "Bus display knows its name, but not when any services are arriving",
+    "link": "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337",
+    "summary": "The modern world is great: even bus stops can get stuck booting",
+    "isoDate": "2026-11-29T10:13:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "offbeat"
+    ],
+    "image": "https://image.theregister.com/?imageId=5312342&width=800",
+    "pinned": false
+  },
+  {
+    "id": "1c7686fd0d1696c4210692b244f2094d554502d8",
+    "title": "BOFH: I've started, so I'll blame someone else",
+    "link": "https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478",
+    "summary": "Our unfriendly neighborhood sysadmin takes the hot seat for two minutes",
+    "isoDate": "2026-11-29T09:08:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Simon Travaglia",
+    "tags": [
+      "bofh"
+    ],
+    "image": "https://image.theregister.com/?imageId=228300&width=800",
+    "pinned": false
+  },
+  {
     "id": "4b3828fdb64345b9398a1397ec7223548f34c4f7",
     "title": "Tesla Update 2026.38 — The Undocumented Changes",
     "link": "https://www.notateslaapp.com/news/5103/tesla-update-2026-38-the-undocumented-changes",
@@ -1376,21 +1406,6 @@
     "pinned": false
   },
   {
-    "id": "3ebdbeda3a299a30ba93fdd94fdacc17ed4e29ff",
-    "title": "Dell and HPE both say they’ve become ‘different companies’",
-    "link": "https://www.theregister.com/systems/2026/11/25/dell-and-hpe-both-say-theyve-become-different-companies/5312003",
-    "summary": "Still slinging hardware – now with added AI and attendant risks or opportunities",
-    "isoDate": "2026-11-25T01:17:30Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "systems"
-    ],
-    "image": "https://image.theregister.com/?imageId=262697&width=800",
-    "pinned": false
-  },
-  {
     "id": "ef5189d1e128ae710672b43d1e0f2d5d1437c504",
     "title": "Tesla FSD V15 Improvements Coming: Faster Reality View, Purple Tint Fix, Santa Mode & More",
     "link": "https://www.notateslaapp.com/news/5078/improvements-coming-to-fsd-v15-lower-latency-for-reality-view-santa-mode-more",
@@ -1451,21 +1466,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/2026/full-screen-maps.webp/8424b9917809e831975afb0e02e3e050/full-screen-maps.jpg",
-    "pinned": false
-  },
-  {
-    "id": "a27ddca7ca7de94596759d99013b568e79b3c10e",
-    "title": "AI godfather Yann LeCun torches Anthropic CEO over AI gatekeeping",
-    "link": "https://www.theregister.com/ai-and-ml/2026/11/24/ai-godfather-yann-lecun-torches-anthropic-ceo-over-ai-gatekeeping/5311986",
-    "summary": "‘It’s like the Ottoman Empire banning the printing press for Arabic so they would keep in control of the dogma,’ he says",
-    "isoDate": "2026-11-24T20:57:08Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Tobias Mann",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5310808&width=800",
     "pinned": false
   },
   {
@@ -1624,19 +1624,6 @@
     "author": "Dagomar Degroot",
     "tags": [],
     "image": "",
-    "pinned": false
-  },
-  {
-    "id": "764f2b48065931bca62f973a84457dee455aaafc",
-    "title": "Tesla FSD v15 Rolls Out With Incredible New Reality View and 25x Better Safety [VIDEO]",
-    "link": "https://www.notateslaapp.com/news/5065/tesla-fsd-v15-rolls-out-with-incredible-new-reality-view-and-25x-better-safety-video",
-    "summary": "Tesla FSD v15 begins rolling out with Reality View, improved safety, smarter navigation, speed camera slowdown, and Bike Rack Mode. <a href=\"https://www.notateslaapp.com/news/5065/tesla-fsd-v15-rolls-out-with-incredible-new-reality-view-and-25x-better-safety-video\">Read More</a>",
-    "isoDate": "2026-11-22T14:33:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-reality-view-2.webp/af01108282dfa05a1e11a772360fd1a6/fsd-v15-reality-view-2.jpg",
     "pinned": false
   }
 ]
