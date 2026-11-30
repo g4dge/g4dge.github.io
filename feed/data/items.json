@@ -1,5 +1,486 @@
 [
   {
+    "id": "1b819ce6dafb5de975c2acd2225011949faf7328",
+    "title": "Amazon takes another shot at productivity software, this time with AI agents",
+    "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+    "isoDate": "2026-11-30T20:13:36Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Scharon Harding",
+    "tags": [
+      "AI",
+      "Biz & IT",
+      "agentic AI",
+      "Amazon",
+      "Amazon Web Services",
+      "generative ai",
+      "software"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "e7d6b361a297a12a4ae0cc2eaf05ce45aa3e6a7c",
+    "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+    "link": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+    "summary": "GPUzilla to require inventory monitoring for non-US neoclouds, bolster compliance oversight",
+    "isoDate": "2026-11-30T19:58:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Tobias Mann",
+    "tags": [
+      "public sector"
+    ],
+    "image": "https://image.theregister.com/?imageId=5309407&width=800",
+    "pinned": false
+  },
+  {
+    "id": "aff35535e94fac524ce883d1b7b0190cb4f1ab6d",
+    "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+    "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+    "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+    "isoDate": "2026-11-30T19:38:05Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Jon Brodkin",
+    "tags": [
+      "Policy",
+      "ABC",
+      "brendan carr",
+      "FCC",
+      "Trump"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/12/brendan-carr-hearing-500x500-1766003291.jpg",
+    "pinned": false
+  },
+  {
+    "id": "8d8afbc7dd0f66b831e8c6065e2e576816b4d9c6",
+    "title": "Tesla Update 2026.44.3.1 Now Leaves Climate On If Other Passengers Remain in the Vehicle",
+    "link": "https://www.notateslaapp.com/news/5108/tesla-update-20264431-now-leaves-climate-on-if-other-passengers-remain-in-the-vehicle",
+    "summary": "Tesla’s 2026.44.3.1 update keeps the car on when passengers stay inside, even without a key nearby, and it’s available on all models. <a href=\"https://www.notateslaapp.com/news/5108/tesla-update-20264431-now-leaves-climate-on-if-other-passengers-remain-in-the-vehicle\">Read More</a>",
+    "isoDate": "2026-11-30T19:34:00Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/climate-icon.jpg/259a2e341582a029a436b536ba366cc0/climate-icon.jpg",
+    "pinned": false
+  },
+  {
+    "id": "44768c95e9c07a18db2a97950dd8fcefd5872443",
+    "title": "Token seller proposes encrypting your AI prompts so nobody can read them",
+    "link": "https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448",
+    "summary": "New York Token Exchange champions confidential computing to protect sensitive business data",
+    "isoDate": "2026-11-30T19:28:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Thomas Claburn",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=5313458&width=800",
+    "pinned": false
+  },
+  {
+    "id": "8521578251600241ab2e62a787f9ac413bb30337",
+    "title": "Amazon wants you to forget it killed its last office suite so you’ll try its new office suite",
+    "link": "https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451",
+    "summary": "This time, Charlie Brown will actually get to kick the football",
+    "isoDate": "2026-11-30T18:59:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Corey Quinn",
+    "tags": [
+      "saas"
+    ],
+    "image": "https://image.theregister.com/?imageId=5313454&width=800",
+    "pinned": false
+  },
+  {
+    "id": "906df654300fcbdc1eb6ed7e33bdf91fc067784b",
+    "title": "EU Says Tesla FSD Approval Vote ‘Likely’ in December",
+    "link": "https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december",
+    "summary": "The EU is preparing a draft decision on Tesla Assisted Driving that will likely go before member states on December 15. <a href=\"https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december\">Read More</a>",
+    "isoDate": "2026-11-30T18:55:00Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd/136.jpeg/944f343990ff29a21b2dee1664eeb025/136.jpg",
+    "pinned": false
+  },
+  {
+    "id": "a3ada43ea59027f2ccc5907efc9973446da80641",
+    "title": "Siri AI will start regurgitating news articles from major publishers",
+    "link": "https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439",
+    "summary": "What 2024 AI headline summary disaster?",
+    "isoDate": "2026-11-30T18:31:48Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Brandon Vigliarolo",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=5296699&width=800",
+    "pinned": false
+  },
+  {
+    "id": "f0162bc97d3a6e5ec7fbdfdcf89250c2f325a7d5",
+    "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+    "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+    "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+    "isoDate": "2026-11-30T18:28:09Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Ashley Belanger",
+    "tags": [
+      "Policy",
+      "AI chips",
+      "china",
+      "Donald Trump",
+      "Howard Lutnick",
+      "Jensen Huang",
+      "NVIDIA"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "359894fb0d0bffffed584ddd0d53778244f24285",
+    "title": "The Star Wars: Starfighter teaser is finally here",
+    "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+    "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
+    "isoDate": "2026-11-30T18:18:28Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Jennifer Ouellette",
+    "tags": [
+      "Culture",
+      "Lucasfilm",
+      "Star Wars: starfighter",
+      "Trailers"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starfighter1-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "718b58368683398d1505eb394d778be0bf88eb1f",
+    "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+    "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+    "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+    "isoDate": "2026-11-30T17:39:34Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Ryan Whitwam",
+    "tags": [
+      "Google",
+      "customer service",
+      "google",
+      "google account"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-floating-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "6b8e589cae9b60e557eb4a7c75615565bdc55a6d",
+    "title": "Swiss to test wood in space, see if they can stick with it",
+    "link": "https://www.theregister.com/offbeat/2026/11/30/swiss-to-test-wood-in-space-see-if-they-can-stick-with-it/5313429",
+    "summary": "Manufacturers could go cuckoo for new materials if six-month trial goes well",
+    "isoDate": "2026-11-30T17:35:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "offbeat"
+    ],
+    "image": "https://image.theregister.com/?imageId=5313436&width=800",
+    "pinned": false
+  },
+  {
+    "id": "f0510b51d3edb8effedc2716251f45493799402b",
+    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+    "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+    "isoDate": "2026-11-30T17:22:08Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Kyle Orland",
+    "tags": [
+      "AI",
+      "Anthropic"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "6400fa885d9ebd69bf16ab15a9fec4f9d26c5de7",
+    "title": "US tells network operator RETN to pack its bags",
+    "link": "https://www.theregister.com/networks/2026/11/30/us-tells-network-operator-retn-to-pack-its-bags/5313402",
+    "summary": "UK-headquartered firm must end covered services by January 1 over undisclosed security concerns",
+    "isoDate": "2026-11-30T17:00:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Dan Robinson",
+    "tags": [
+      "networks"
+    ],
+    "image": "https://image.theregister.com/?imageId=5219655&width=800",
+    "pinned": false
+  },
+  {
+    "id": "87184f4e49a13d93d8daa7aa0a827bb1f2eacec5",
+    "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+    "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+    "summary": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
+    "isoDate": "2026-11-30T16:31:39Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Jonathan M. Gitlin",
+    "tags": [
+      "Cars",
+      "F1",
+      "Formula 1"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2307398283-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "ee489c450398a6f513339110ace745adb0389439",
+    "title": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+    "link": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
+    "summary": "Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions",
+    "isoDate": "2026-11-30T16:15:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Connor Jones",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=252194&width=800",
+    "pinned": false
+  },
+  {
+    "id": "05375ce1e17ccee498fecaa178e5f420df62ff32",
+    "title": "AI barely dents mobile traffic as Ericsson warns of heavier demands ahead",
+    "link": "https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321",
+    "summary": "Generative apps' share grew fivefold on one network over 18 months, with uploads accounting for 30%",
+    "isoDate": "2026-11-30T15:30:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Dan Robinson",
+    "tags": [
+      "networks"
+    ],
+    "image": "https://image.theregister.com/?imageId=5313339&width=800",
+    "pinned": false
+  },
+  {
+    "id": "3894d6b9e87fbaf8d8d33c98564fd567c4061cd0",
+    "title": "Microsoft keeps Agent Framework offline after malware mess",
+    "link": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+    "summary": "Credential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access",
+    "isoDate": "2026-11-30T14:45:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "cyber-crime"
+    ],
+    "image": "https://image.theregister.com/?imageId=5274310&width=800",
+    "pinned": false
+  },
+  {
+    "id": "eaa5641d53afb2e61235eb796882de829258cc4e",
+    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+    "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+    "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+    "isoDate": "2026-11-30T14:40:03Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Tim Bradshaw, Financial Times",
+    "tags": [
+      "AI",
+      "Policy",
+      "apple",
+      "ChatGPT",
+      "ip",
+      "openai",
+      "syndication",
+      "trade secrets"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "c6c1a2cfdffd0836556f9522416b35191c9efa80",
+    "title": "Norway's biggest universities resist an identity crisis made in America",
+    "link": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
+    "summary": "NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control",
+    "isoDate": "2026-11-30T14:23:43Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Connor Jones",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=244169&width=800",
+    "pinned": false
+  },
+  {
+    "id": "d27a68b0356ebafdd911a9d911eb82326f20467d",
+    "title": "The computer that brought business into the digital age turns 75",
+    "link": "https://www.theregister.com/offbeat/2026/11/30/the-computer-that-brought-business-into-the-digital-age-turns-75/5313314",
+    "summary": "Former LEO programmers recall flowcharts, punched tape, and waiting overnight to see whether their code worked",
+    "isoDate": "2026-11-30T13:13:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "offbeat"
+    ],
+    "image": "https://image.theregister.com/?imageId=202529&width=800",
+    "pinned": false
+  },
+  {
+    "id": "51b990c242d91df7ba96a64e5a1bf2e763a8f83a",
+    "title": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
+    "link": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325",
+    "summary": "Regulator has plenty of practice issuing penalties, rather less success collecting them overseas",
+    "isoDate": "2026-11-30T12:52:19Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Connor Jones",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=239983&width=800",
+    "pinned": false
+  },
+  {
+    "id": "bc40f6f0e3b04dad1c9d3cb78b3ffc3ca9e045e7",
+    "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+    "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+    "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+    "isoDate": "2026-11-30T12:00:18Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Nick Indge",
+    "tags": [
+      "Features",
+      "Tech",
+      "android",
+      "grapheneos",
+      "motorola",
+      "pixel",
+      "pixel 10",
+      "pixel 9a"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "830e5fc08bad08f8be5731b3a3ddf5191e7663f1",
+    "title": "Pop!_OS 26.04 is here – for new installs, anyway",
+    "link": "https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349",
+    "summary": "Want to try a tiling Linux? Forget Omarchy, try this",
+    "isoDate": "2026-11-30T11:45:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Liam Proven",
+    "tags": [
+      "os platforms"
+    ],
+    "image": "https://image.theregister.com/?imageId=5302908&width=800",
+    "pinned": false
+  },
+  {
+    "id": "8914e4a9858784e96e424c55a035bebe265e1f49",
+    "title": "Cricket, grasshopper and beetle jumps",
+    "link": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty",
+    "summary": "<p><img alt=\"Photo of a grasshopper in mid-jump with wings spread against a purple background.\" src=\"https://images.aeonmedia.co/images/e023e0de-c5ec-4219-8149-7996ae890eb0/cricket_-grasshopper-and-beetle-jumps-landscape-1.jpg?width=1200&amp;quality=75&amp;format=auto\" /></p><p>Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit</p><p><em>- by Aeon Video</em></p><p><a href=\"https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty\">Watch on Aeon</a></p>",
+    "isoDate": "2026-11-30T11:01:00Z",
+    "source": "Aeon",
+    "category": "Long Reads",
+    "author": "Aeon Video",
+    "tags": [],
+    "image": "",
+    "pinned": false
+  },
+  {
+    "id": "a2eac3fbb35c9574b6acedba4fe18ff2cea56033",
+    "title": "UK.gov awards scandal-hit Fujitsu £9.5M to prop up 'critical' 52-year-old police tech for 1 more year",
+    "link": "https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286",
+    "summary": "Home Office posts details after <span class=\"italic m-italic\">El Reg</span> probe as seven-month publication delay to contract notice raises legal questions",
+    "isoDate": "2026-11-30T11:00:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Lindsay Clark",
+    "tags": [
+      "public sector"
+    ],
+    "image": "https://image.theregister.com/?imageId=5309719&width=800",
+    "pinned": false
+  },
+  {
+    "id": "1c24648c6eb67eac9c9288a5a76bc63fc35e85e5",
+    "title": "Striving blind and raw",
+    "link": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+    "summary": "<p><img alt=\"Two people on a riverbank hugging on a tree stump, another person sits alone nearby with his head in his hands, with bridges in the background.\" src=\"https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&amp;quality=75&amp;format=auto\" /></p><p>At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too</p><p><em>- by David Bather Woods</em></p><p><a href=\"https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation\">Read on Aeon</a></p>",
+    "isoDate": "2026-11-30T11:00:00Z",
+    "source": "Aeon",
+    "category": "Long Reads",
+    "author": "David Bather Woods",
+    "tags": [],
+    "image": "",
+    "pinned": false
+  },
+  {
+    "id": "b315606658efc9fc5310ba4d5682ad8c7ce4c3b5",
+    "title": "Jensen's 11-day vacation woke people up to the fragility of the AI industry",
+    "link": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+    "summary": "And don't get us started about the nightmare this is going to be for Silicon Valley HR departments",
+    "isoDate": "2026-11-30T10:15:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Brandon Vigliarolo",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=262815&width=800",
+    "pinned": false
+  },
+  {
+    "id": "47d810ba3b220ec652dd7f9fd2243e44905d81fa",
+    "title": "Russell Brand: how the conspiracy theory ecosystem responded to the conviction of their star",
+    "link": "https://www.skeptic.org.uk/2026/11/russell-brand-how-the-conspiracy-theory-ecosystem-responded-to-the-conviction-of-their-star/",
+    "summary": "<p>After Russell Brand's conviction for a string of offences, the conspiracy theory world he inhabited reacted with denial, rejection, and paranoid suspicion.</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/11/russell-brand-how-the-conspiracy-theory-ecosystem-responded-to-the-conviction-of-their-star/\">Russell Brand: how the conspiracy theory ecosystem responded to the conviction of their star</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
+    "isoDate": "2026-11-30T10:00:00Z",
+    "source": "The Skeptic",
+    "category": "Tech",
+    "author": "Michael Marshall",
+    "tags": [
+      "Conspiracy Theories"
+    ],
+    "image": "",
+    "pinned": false
+  },
+  {
+    "id": "8cad2fed4dbd3a36845c8f49e7d424a1a3e5bd07",
+    "title": "Why put datacenters in space when you could microwave a hole in the ground?",
+    "link": "https://www.theregister.com/columnists/2026/11/30/why-put-datacenters-in-space-when-you-could-microwave-a-hole-in-the-ground/5312475",
+    "summary": "Quaise's bid to tap Earth's deep heat could give Musk's orbital ambitions some unwelcome competition",
+    "isoDate": "2026-11-30T09:30:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Rupert Goodwins",
+    "tags": [
+      "columnists"
+    ],
+    "image": "https://image.theregister.com/?imageId=5312489&width=800",
+    "pinned": false
+  },
+  {
     "id": "ab53a91656bfe38932435ff16326e7d447932a33",
     "title": "Nervous repair tech made 'magic smoke' – the stuff that burns a lot of money and time",
     "link": "https://www.theregister.com/on-prem/2026/11/30/nervous-repair-tech-made-magic-smoke-the-stuff-that-burns-a-lot-of-money-and-time/5312465",
@@ -890,7 +1371,7 @@
     "category": "Tech",
     "author": "",
     "tags": [],
-    "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/manual-battery-preconditioning.png/66deac2a0d7aad490aaf3216ddb519ac/manual-battery-preconditioning.jpg",
+    "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/user-presence-detection.png/645a1a7cb42d62e2343923573e1cc991/user-presence-detection.jpg",
     "pinned": false
   },
   {
@@ -909,21 +1390,6 @@
     "pinned": false
   },
   {
-    "id": "f36576a4501b2218586b61ee0cffb6cbd6eb279e",
-    "title": "India’s government ponders cradle to grave AI oversight",
-    "link": "https://www.theregister.com/public-sector/2026/11/26/indias-government-ponders-cradle-to-grave-ai-oversight/5312275",
-    "summary": "Machines of loving grace to turn social media grumps into services, finger painting into career advice",
-    "isoDate": "2026-11-26T03:42:56Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "public sector"
-    ],
-    "image": "https://image.theregister.com/?imageId=5312280&width=800",
-    "pinned": false
-  },
-  {
     "id": "73a1a236694ed1314b8e36dff002d06a74701e53",
     "title": "Tesla Adds 1,000+ Superchargers & More Ahead of Thanksgiving Rush",
     "link": "https://www.notateslaapp.com/news/5086/tesla-adds-1000-superchargers-more-ahead-of-thanksgiving-rush",
@@ -934,21 +1400,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/charging/tesla-thanksgiving-supercharger-preparations-2026.webp/249059171acf072c62c26efc5e264a0e/tesla-thanksgiving-supercharger-preparations-2026.jpg",
-    "pinned": false
-  },
-  {
-    "id": "ab22efe739306dba9df89c6847b9135e8062084e",
-    "title": "The sky was once full of stars, kids; then the FCC let Elon Musk launch a million datacenter satellites",
-    "link": "https://www.theregister.com/off-prem/2026/11/25/the-sky-was-once-full-of-stars-kids-then-the-fcc-let-elon-musk-launch-a-million-datacenter-satellites/5312268",
-    "summary": "Approval for ‘Starmind’ granted but it’s a long way from the launchpad, or making sense",
-    "isoDate": "2026-11-25T22:54:07Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "off-prem"
-    ],
-    "image": "https://image.theregister.com/?imageId=229375&width=800",
     "pinned": false
   },
   {
@@ -1022,21 +1473,6 @@
     "pinned": false
   },
   {
-    "id": "9398c1750b17f9c48394c3577673a74745c22807",
-    "title": "The security of US water systems is even leakier than we thought",
-    "link": "https://www.theregister.com/security/2026/11/25/the-security-of-us-water-systems-is-even-leakier-than-we-thought/5312243",
-    "summary": "And intruders don't always need to exploit bugs to break in",
-    "isoDate": "2026-11-25T19:40:17Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Jessica Lyons",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5312249&width=800",
-    "pinned": false
-  },
-  {
     "id": "fec9804b5d414cd17e907e4d75694acdbcfcf32e",
     "title": "Tesla Nearly Doubles Dallas Robotaxi Service Area",
     "link": "https://www.notateslaapp.com/news/5081/tesla-nearly-doubles-dallas-robotaxi-service-area",
@@ -1047,60 +1483,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-dallas-robotaxi-geofence-expansion-nov-25-2026.webp/d4ea7923704d2aa5e9e801d18e4ebf54/tesla-dallas-robotaxi-geofence-expansion-nov-25-2026.jpg",
-    "pinned": false
-  },
-  {
-    "id": "6f937299d9db2129ffb9a33a6dd354c17ea540cd",
-    "title": "Backblaze explains why it's sharing customer information with advertisers",
-    "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-    "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-    "isoDate": "2026-11-25T18:38:29Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Scharon Harding",
-    "tags": [
-      "Biz & IT",
-      "Backblaze",
-      "backup",
-      "cloud",
-      "cloud storage"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "8540e8010e35347fad47dec9a2ebd683d92837c4",
-    "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
-    "link": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-    "summary": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
-    "isoDate": "2026-11-25T18:22:38Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Eric Berger",
-    "tags": [
-      "Policy",
-      "Space",
-      "FCC",
-      "orbital data centers",
-      "space",
-      "spacex"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starmind-500x500.jpeg",
-    "pinned": false
-  },
-  {
-    "id": "7a400825427439679a703aaa441c9e9ad09a54d7",
-    "title": "Huawei and crew tout homegrown EDA tools to overcome China’s fab deficit",
-    "link": "https://www.theregister.com/systems/2026/11/25/huawei-and-crew-tout-homegrown-eda-tools-to-overcome-chinas-fab-deficit/5312205",
-    "summary": "Chip design software leans heavily into 3D packaging and multi-node assemblies",
-    "isoDate": "2026-11-25T18:02:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Tobias Mann",
-    "tags": [
-      "systems"
-    ],
-    "image": "https://image.theregister.com/?imageId=5312212&width=800",
     "pinned": false
   },
   {
@@ -1117,300 +1499,6 @@
     "pinned": false
   },
   {
-    "id": "863ac3a2c21b865539f88dec2c340c3e46e43fc6",
-    "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
-    "link": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
-    "summary": "An independent browser engine arrives on Linux and macOS, and we've tried it.",
-    "isoDate": "2026-11-25T17:33:30Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Nick Indge",
-    "tags": [
-      "Tech",
-      "Browser Alpha",
-      "Independent Browser Engine",
-      "Ladybird"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ladybird_Browser_Rendering_Ladybird_Page_wide-500x500.png",
-    "pinned": false
-  },
-  {
-    "id": "df6498f6a0a8d1b2b2eaf9e2a6934bdad31659db",
-    "title": "Hera probe finds DART left a stadium-sized dent in asteroid Dimorphos",
-    "link": "https://www.theregister.com/science/2026/11/25/hera-probe-finds-dart-left-a-stadium-sized-dent-in-asteroid-dimorphos/5312153",
-    "summary": "Next step is to move in for a closer look at the carnage",
-    "isoDate": "2026-11-25T17:30:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "science"
-    ],
-    "image": "https://image.theregister.com/?imageId=5312159&width=800",
-    "pinned": false
-  },
-  {
-    "id": "61ca50113ad58c569d869f470d7a3042aeeca5b4",
-    "title": "Etsy clarifies AI terms after seller backlash",
-    "link": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
-    "summary": "One veteran illustrator dismisses revisions as \"sugar coating.\"",
-    "isoDate": "2026-11-25T17:12:57Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Cyrus Farivar",
-    "tags": [
-      "Policy",
-      "AI",
-      "Etsy",
-      "training data"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2289651678-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "243e0059920153212f33b0562bc47ef3288b7a49",
-    "title": "Microsoft's NTLM security changes trip up third-party logins",
-    "link": "https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085",
-    "summary": "It's not our fault if you've implemented it wrong",
-    "isoDate": "2026-11-25T17:01:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5244798&width=800",
-    "pinned": false
-  },
-  {
-    "id": "e9e0378b264994fa8e200c49ddbcbb7d8e7b21a0",
-    "title": "HP sees premium-priced AI PCs as its meal ticket in a shrinking market",
-    "link": "https://www.theregister.com/personal-tech/2026/11/25/hp-sees-premium-priced-ai-pcs-as-its-meal-ticket-in-a-shrinking-market/5312174",
-    "summary": "PC shipments set to fall further thanks to the memory shortage, but high-margin models for AI at the edge keep profits up",
-    "isoDate": "2026-11-25T17:00:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "personal tech"
-    ],
-    "image": "https://image.theregister.com/?imageId=228369&width=800",
-    "pinned": false
-  },
-  {
-    "id": "148a75b422c2ea8bdc0d7044c6700105fd9a3ef4",
-    "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-    "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-    "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
-    "isoDate": "2026-11-25T16:47:14Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Jeremy Hsu",
-    "tags": [
-      "AI",
-      "Tech",
-      "ai data centers",
-      "Amazon Web Services",
-      "ars live",
-      "Ars Live Conversations",
-      "AWS",
-      "big tech",
-      "cloud",
-      "cloud computing",
-      "cloud services",
-      "data centers",
-      "outages",
-      "Russia invasion of Ukraine",
-      "Russia war on Ukraine",
-      "Russian invasion of Ukraine",
-      "Russian war on Ukraine",
-      "Ukraine war",
-      "USA-Iran War"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "7deeca46c74df398bb41313cb74d5a3b3f8d9f4a",
-    "title": "US Treasury financial crimes unit becomes latest fed breach victim",
-    "link": "https://www.theregister.com/security/2026/11/25/us-treasury-financial-crimes-unit-becomes-latest-fed-breach-victim/5312165",
-    "summary": "FinCEN takes systems offline and extends filing deadlines while investigating 'unauthorized access'",
-    "isoDate": "2026-11-25T16:40:16Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=232475&width=800",
-    "pinned": false
-  },
-  {
-    "id": "9cfcbabc051f9e01a5d73064303296bf5bbc70a2",
-    "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
-    "link": "https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/",
-    "summary": "Huawei didn’t try very hard to hide thefts of US trade secrets, DOJ says.",
-    "isoDate": "2026-11-25T16:33:45Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Ashley Belanger",
-    "tags": [
-      "Policy",
-      "Huawei",
-      "money laundering",
-      "telecommunications",
-      "trade secrets",
-      "US-China relations"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2306257922-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "5b2725fe9fc1b28db5929990c763e70de30e2e44",
-    "title": "Lead azide detonation sends clouds over Iowa as questions of health risks swirl",
-    "link": "https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/",
-    "summary": "Prior modeling estimated the plume would cover hundreds of square miles.",
-    "isoDate": "2026-11-25T15:35:17Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Beth Mole",
-    "tags": [
-      "Health"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "fcbf147fa89eeba5d73cdede4406e6f6f30d9494",
-    "title": "NASA's nuclear-powered Mars delivery service takes shape",
-    "link": "https://www.theregister.com/science/2026/11/25/nasas-nuclear-powered-mars-delivery-service-takes-shape/5312147",
-    "summary": "SR-1 Freedom gets a shorter boom and larger antennas, with roughly two years to finish design, construction, and testing",
-    "isoDate": "2026-11-25T15:30:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "science"
-    ],
-    "image": "https://image.theregister.com/?imageId=226873&width=800",
-    "pinned": false
-  },
-  {
-    "id": "0d89b0a5372069c085a90b9a63d15e8628a0fb5f",
-    "title": "Microsoft fixes Office dialog that had nothing to say and wouldn't go away",
-    "link": "https://www.theregister.com/software/2026/11/25/microsoft-fixes-office-dialog-that-had-nothing-to-say-and-wouldnt-go-away/5312057",
-    "summary": "Update resolves work-blocking popup, but affected users may need an administrator command prompt to install it",
-    "isoDate": "2026-11-25T14:45:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "software"
-    ],
-    "image": "https://image.theregister.com/?imageId=5244266&width=800",
-    "pinned": false
-  },
-  {
-    "id": "b8004cf8d62fc2052c7e54ab745745818b220fdf",
-    "title": "A familiar Iranian hacking group has found a new way to cause chaos",
-    "link": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
-    "summary": "France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers.",
-    "isoDate": "2026-11-25T14:29:43Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Tom Wilson, Financial Times",
-    "tags": [
-      "Security",
-      "cybersecurity",
-      "freezer hack",
-      "Iran",
-      "Iran Revolutionary Guard Corps",
-      "iranian state hackers",
-      "syndication"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/freezer-cleanup-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "466f09fc7b7da0551ac861f692a9af93c20b34b8",
-    "title": "JetBrains finds agents may cheat with open source",
-    "link": "https://www.theregister.com/devops/2026/11/25/jetbrains-finds-agents-may-cheat-with-open-source/5311999",
-    "summary": "AI coding agents caught peeking at GitHub answers, stumble when JetBrains hides the crib sheet",
-    "isoDate": "2026-11-25T14:07:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Joab Jackson",
-    "tags": [
-      "devops"
-    ],
-    "image": "https://image.theregister.com/?imageId=1683207&width=800",
-    "pinned": false
-  },
-  {
-    "id": "befc49c829276d7b9299eefdf39e025b0bfa5b6a",
-    "title": "Debian wakes up wearing Windows XP's actual skin",
-    "link": "https://www.theregister.com/os-platforms/2026/11/25/debian-wakes-up-wearing-windows-xps-actual-skin/5312111",
-    "summary": "Win4Wine runs the genuine Explorer shell atop Linux",
-    "isoDate": "2026-11-25T13:23:32Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Liam Proven",
-    "tags": [
-      "os platforms"
-    ],
-    "image": "https://image.theregister.com/?imageId=5312115&width=800",
-    "pinned": false
-  },
-  {
-    "id": "b04f14cda0b566567d05a298fd73efb9cf68b9c4",
-    "title": "Microsoft 365 Backup stretches recovery window to ten years",
-    "link": "https://www.theregister.com/saas/2026/11/25/microsoft-365-backup-stretches-recovery-window-to-ten-years/5312043",
-    "summary": "Sadly, no time travel back to 2016",
-    "isoDate": "2026-11-25T12:35:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "saas"
-    ],
-    "image": "https://image.theregister.com/?imageId=232945&width=800",
-    "pinned": false
-  },
-  {
-    "id": "32a0ae0f6ecbc7b47b7a24efc889bb2f0c1623e2",
-    "title": "Amazon to flog motors in Britain, but Prime won't deliver",
-    "link": "https://www.theregister.com/personal-tech/2026/11/25/amazon-to-flog-motors-in-britain-but-prime-wont-deliver/5312080",
-    "summary": "Hyundai leads 2027 rollout, with a showroom visit still required to finish the paperwork",
-    "isoDate": "2026-11-25T12:19:20Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "personal tech"
-    ],
-    "image": "https://image.theregister.com/?imageId=258277&width=800",
-    "pinned": false
-  },
-  {
-    "id": "e97fae54855e27b5a7a2db3d617196018a97304a",
-    "title": "AI may soon change what it means to be a theoretical physicist",
-    "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-    "summary": "Frontier AI is already solving problems that once took top physicists a full day.",
-    "isoDate": "2026-11-25T12:00:28Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Dan Kagan-Kans, Understanding AI",
-    "tags": [
-      "AI",
-      "Features",
-      "Science",
-      "frontier models",
-      "Physics"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-500x500.jpg",
-    "pinned": false
-  },
-  {
     "id": "940793fb63f018aaec105c36488908315df57783",
     "title": "Tesla Raises Cyberbeast Price Again, Ends Cybertruck Leases",
     "link": "https://www.notateslaapp.com/news/5079/tesla-raises-cyberbeast-price-again-ends-cybertruck-leases",
@@ -1421,36 +1509,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/cybertruck/tesla-cybertruck-cyberbeast-price-increase-nov-24-2026-2.webp/947bc8e1afef6d87623fdddd314a2558/tesla-cybertruck-cyberbeast-price-increase-nov-24-2026-2.jpg",
-    "pinned": false
-  },
-  {
-    "id": "5baa8b1de0f5b58e006644983d95f3ce6e82cd48",
-    "title": "Gatwick drop-off customers' personal data exposed in supplier breach",
-    "link": "https://www.theregister.com/security/2026/11/25/gatwick-drop-off-customers-personal-data-exposed-in-supplier-breach/5312060",
-    "summary": "AutoPay login and vehicle records affected, alongside limited payment information and customer service emails",
-    "isoDate": "2026-11-25T11:16:18Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=227789&width=800",
-    "pinned": false
-  },
-  {
-    "id": "b536b61b7be9ec5a8c8b3c8e9c92e6205cd741b6",
-    "title": "The world's fastest computers have a problem: Keeping the work running",
-    "link": "https://www.theregister.com/hpc/2026/11/25/the-worlds-fastest-computers-have-a-problem-keeping-the-work-running/5311710",
-    "summary": "I node what you did last summer: you went down when an HPC project was relying on you",
-    "isoDate": "2026-11-25T10:15:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Abhishek Jadhav",
-    "tags": [
-      "hpc"
-    ],
-    "image": "https://image.theregister.com/?imageId=5311858&width=800",
     "pinned": false
   },
   {
@@ -1570,84 +1628,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/2025/santa-mode_2025.jpg/910bc28623405b8ef44819c8ae71cea8/santa-mode_2025.jpg",
-    "pinned": false
-  },
-  {
-    "id": "f5415ea000ce38e6ec82ff954fb169ad946e61e9",
-    "title": "Tesla FSD V15 Finally Removes the Disengagement Menu",
-    "link": "https://www.notateslaapp.com/news/5069/tesla-fsd-v15-finally-removes-the-disengagement-menu",
-    "summary": "FSD v15 removes the pop-up that asked drivers why they took over from FSD, so there’s nothing to dismiss when you disengage now <a href=\"https://www.notateslaapp.com/news/5069/tesla-fsd-v15-finally-removes-the-disengagement-menu\">Read More</a>",
-    "isoDate": "2026-11-23T19:06:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-14-3-3-disengagement-menu-options-1779008636.webp/349f5d8221103b4bf63f536f6881facf/fsd-14-3-3-disengagement-menu-options-1779008636.jpg",
-    "pinned": false
-  },
-  {
-    "id": "a9c53b8d6f22e1461954bc37150a4689f2df8b34",
-    "title": "How Tesla's FSD V15 Reality View Actually Works [VIDEO]",
-    "link": "https://www.notateslaapp.com/news/5068/how-teslas-fsd-v15-reality-view-actually-works-video",
-    "summary": "How FSD v15's Reality View is generated, what Musk said about latency and AI5, and why it doesn't show exactly what FSD sees <a href=\"https://www.notateslaapp.com/news/5068/how-teslas-fsd-v15-reality-view-actually-works-video\">Read More</a>",
-    "isoDate": "2026-11-23T17:21:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-v15-reality-view-touchscreen-hero.webp/7d3e54106aa55179d4d2af054335ed31/tesla-fsd-v15-reality-view-touchscreen-hero.jpg",
-    "pinned": false
-  },
-  {
-    "id": "830d086a66bc45de657e91ff9a333564f3b83009",
-    "title": "Tesla Is Looking to Add Starlink to Its Vehicles Next Year",
-    "link": "https://www.notateslaapp.com/news/5067/tesla-is-looking-to-add-starlink-to-its-vehicles-next-year",
-    "summary": "Elon Musk says Tesla could bring built-in Starlink to all its vehicles by late 2027, improving vehicle connectivity/ <a href=\"https://www.notateslaapp.com/news/5067/tesla-is-looking-to-add-starlink-to-its-vehicles-next-year\">Read More</a>",
-    "isoDate": "2026-11-23T16:15:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/model-3-starlink-concept.webp/dcd9a278134a823bc90f1768cfaf9957/model-3-starlink-concept.jpg",
-    "pinned": false
-  },
-  {
-    "id": "986000168306409325df917c288c2930a311679a",
-    "title": "Tesla Confirms Its Next-Gen FSD Computer (AI4.5) Will Now Include Less Ram Than Planned",
-    "link": "https://www.notateslaapp.com/news/5066/tesla-confirms-its-next-gen-fsd-computer-ai45-will-now-include-less-ram-than-planned",
-    "summary": "Tesla confirms AI4.5 will now include less RAM than initially announced. The new FSD computer will still boast a 50% increase of RAM compared to AI4. <a href=\"https://www.notateslaapp.com/news/5066/tesla-confirms-its-next-gen-fsd-computer-ai45-will-now-include-less-ram-than-planned\">Read More</a>",
-    "isoDate": "2026-11-23T15:24:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/hardware/ai4-chip-hardware.webp/05de79ca973273cf526f21e496776305/ai4-chip-hardware.jpg",
-    "pinned": false
-  },
-  {
-    "id": "6edeea2b4b92d05b4e0f46a58d71a32595ed99f3",
-    "title": "The wind and the song: the treachery of AI",
-    "link": "https://aeon.co/videos/what-does-it-mean-when-humans-and-technology-become-indistinguishable",
-    "summary": "<p><img alt=\"A painting of a wooden pipe with French text “Qu’est-ce que c’est ?” below on a textured background.\" src=\"https://images.aeonmedia.co/images/843e9a5c-2745-49cd-bb43-931674e4832d/the-wind-and-the-song-landscape-2-ai.jpg?width=1200&amp;quality=75&amp;format=auto\" /></p><p>As AI learns to look, talk and think ever more like us, this short film asks how we can stay fully human alongside it</p><p><em>- by Aeon Video</em></p><p><a href=\"https://aeon.co/videos/what-does-it-mean-when-humans-and-technology-become-indistinguishable\">Watch on Aeon</a></p>",
-    "isoDate": "2026-11-23T11:01:00Z",
-    "source": "Aeon",
-    "category": "Long Reads",
-    "author": "Aeon Video",
-    "tags": [],
-    "image": "",
-    "pinned": false
-  },
-  {
-    "id": "7df9a0f4003a422bde09afd5a2fc14d76ca906d2",
-    "title": "A colossal oscillation",
-    "link": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino",
-    "summary": "<p><img alt=\"Sepia-toned photo of a cityscape with a massive dust storm approaching from the horizon under a cloudy sky.\" src=\"https://images.aeonmedia.co/images/db143ee5-8693-43d5-a478-870c77a733a7/trevor-farrer-bom-.jpg?width=1200&amp;quality=75&amp;format=auto\" /></p><p>El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future?</p><p><em>- by Dagomar Degroot</em></p><p><a href=\"https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino\">Read on Aeon</a></p>",
-    "isoDate": "2026-11-23T11:00:00Z",
-    "source": "Aeon",
-    "category": "Long Reads",
-    "author": "Dagomar Degroot",
-    "tags": [],
-    "image": "",
     "pinned": false
   }
 ]
