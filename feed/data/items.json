@@ -1,5 +1,311 @@
 [
   {
+    "id": "774b859ebbdda7db98ce5f7ee4f85d3d48f4996e",
+    "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+    "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+    "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+    "isoDate": "2026-12-04T16:16:49Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Stephen Clark",
+    "tags": [
+      "Space",
+      "Amazon",
+      "blue origin",
+      "china",
+      "falcon 9",
+      "india",
+      "isar aerospace",
+      "launch",
+      "long march 2f",
+      "new glenn",
+      "PSLV",
+      "rocket report",
+      "russia",
+      "shenzhou",
+      "soyuz",
+      "spacex"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "b07a680e1cbb11860889e6901a030f93a192d641",
+    "title": "Microsoft updates Teams with unexpected meeting avoidance feature",
+    "link": "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612",
+    "summary": "Desktop clients and browsers hit intermittent join failures, fix expected by December 9",
+    "isoDate": "2026-12-04T16:15:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "saas"
+    ],
+    "image": "https://image.theregister.com/?imageId=254434&width=800",
+    "pinned": false
+  },
+  {
+    "id": "f4441440692dda257ffa3677f75e51761f83c8d8",
+    "title": "Your coding agents are burying you in pull requests. Now what?",
+    "link": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
+    "summary": "<span class=\"font-weight-bold m-font-weight-bold\">PARTNER CONTENT:</span> Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases",
+    "isoDate": "2026-12-04T16:00:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Sahil M Bansal",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=5312602&width=800",
+    "pinned": false
+  },
+  {
+    "id": "c40fa3d181c954f2ea92b20c86143c69bf177140",
+    "title": "Good news, everyone! Fortnite on Linux is in beta",
+    "link": "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
+    "summary": "Commercial reality pushes for signed, sealed kernels and more",
+    "isoDate": "2026-12-04T15:42:11Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Liam Proven",
+    "tags": [
+      "os platforms"
+    ],
+    "image": "https://image.theregister.com/?imageId=233232&width=800",
+    "pinned": false
+  },
+  {
+    "id": "6df86d8c2a9ac180192c0f15daf00c4c055ad6ef",
+    "title": "An unprecedented El Niño is making a bad climate situation worse",
+    "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+    "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+    "isoDate": "2026-12-04T14:59:01Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Georgina Gustin, Inside Climate News",
+    "tags": [
+      "Science",
+      "climate change",
+      "El Niño",
+      "global warming",
+      "syndication",
+      "WMO"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "9f3bdc952b6d3bd301cfafb982a0cb9c99b28832",
+    "title": "AI-wielding crooks help themselves to DoorDash user data",
+    "link": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+    "summary": "Delivery giant turns the same technology against intruders, but won't say how many people were affected",
+    "isoDate": "2026-12-04T14:46:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Carly Page",
+    "tags": [
+      "cyber-crime"
+    ],
+    "image": "https://image.theregister.com/?imageId=5314698&width=800",
+    "pinned": false
+  },
+  {
+    "id": "015e86b1899a30bbdc83788b95f83adcf3978731",
+    "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+    "link": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+    "summary": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments",
+    "isoDate": "2026-12-04T14:01:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Carly Page",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=225057&width=800",
+    "pinned": false
+  },
+  {
+    "id": "d8ca24b0685ee77740fab75279d7a9f757170c3c",
+    "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+    "link": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
+    "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions",
+    "isoDate": "2026-12-04T12:29:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Connor Jones",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=261161&width=800",
+    "pinned": false
+  },
+  {
+    "id": "d00aad773cc65cf42fccf16bac583c9270a3a816",
+    "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+    "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+    "summary": "Help yourself to prizes by helping us raise money for good causes.",
+    "isoDate": "2026-12-04T12:00:10Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Kyle Orland",
+    "tags": [
+      "Features",
+      "Gaming",
+      "charity drive"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "ed059d0987aec849802105617824a137ebdf941e",
+    "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
+    "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+    "summary": "Free ebook library says it fixed the damage in three days, but is still waiting for its university host to give it the all-clear",
+    "isoDate": "2026-12-04T11:44:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Carly Page",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=229795&width=800",
+    "pinned": false
+  },
+  {
+    "id": "11e8d60fd05c417c4f3221e210d34a3b72f3405e",
+    "title": "Microsoft techie recreates 365 companion apps destined for the Redmond scrapheap",
+    "link": "https://www.theregister.com/offbeat/2026/12/04/microsoft-techie-recreates-365-companion-apps-destined-for-the-redmond-scrapheap/5314260",
+    "summary": "Scott Hanselman's open source Calendar and People alternatives offer somewhere to go after December 16 retirement",
+    "isoDate": "2026-12-04T11:01:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "offbeat"
+    ],
+    "image": "https://image.theregister.com/?imageId=251452&width=800",
+    "pinned": false
+  },
+  {
+    "id": "2944858832fb4b151d045d613dfa319a6ce27639",
+    "title": "The Skeptic Podcast – Episode 093",
+    "link": "https://www.skeptic.org.uk/2026/12/the-skeptic-podcast-episode-093/",
+    "summary": "<p>Featuring articles from Karin McClure (March 2023), Charles Paxton (September 2022), Cesar Baima (November 2024), and Christian Chaffee (December 2023).</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/12/the-skeptic-podcast-episode-093/\">The Skeptic Podcast – Episode 093</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
+    "isoDate": "2026-12-04T11:00:00Z",
+    "source": "The Skeptic",
+    "category": "Tech",
+    "author": "The Skeptic Podcast",
+    "tags": [
+      "Podcast"
+    ],
+    "image": "",
+    "pinned": false
+  },
+  {
+    "id": "a0daaa8b0a63af87b350e6ab9fe644cdd85df8d6",
+    "title": "When I vanished",
+    "link": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+    "summary": "<p><img alt=\"Grainy black and white photo of a person’s face obscured by horizontal light streaks.\" src=\"https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&amp;quality=75&amp;format=auto\" /></p><p>A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed</p><p><em>- by Webb Wright</em></p><p><a href=\"https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind\">Read on Aeon</a></p>",
+    "isoDate": "2026-12-04T11:00:00Z",
+    "source": "Aeon",
+    "category": "Long Reads",
+    "author": "Webb Wright",
+    "tags": [],
+    "image": "",
+    "pinned": false
+  },
+  {
+    "id": "8f454c876f63691cec305ae10f007164024438ed",
+    "title": "NHS England faces tax bill over IR35 failings involving 4,500 contractors",
+    "link": "https://www.theregister.com/public-sector/2026/12/04/nhs-england-faces-tax-bill-over-ir35-failings-involving-4500-contractors/5314351",
+    "summary": "UK.gov still struggles to comply with law applying to freelance tech workers",
+    "isoDate": "2026-12-04T10:15:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Lindsay Clark",
+    "tags": [
+      "public sector"
+    ],
+    "image": "https://image.theregister.com/?imageId=5288694&width=800",
+    "pinned": false
+  },
+  {
+    "id": "c49ccf84bcedb85aaf1e4f8d960b12816336b778",
+    "title": "Kambo – the toxin-based traditional ceremony and wellness trend that harms humans and animals",
+    "link": "https://www.skeptic.org.uk/2026/12/kambo-the-toxin-based-traditional-ceremony-and-wellness-trend-that-harms-humans-and-animals/",
+    "summary": "<p>Using toxins derived from the secretions from frogs, Kambo ceremonies induce vomiting and purging in humans, with little regard for the amphibian sources.</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/12/kambo-the-toxin-based-traditional-ceremony-and-wellness-trend-that-harms-humans-and-animals/\">Kambo – the toxin-based traditional ceremony and wellness trend that harms humans and animals</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
+    "isoDate": "2026-12-04T10:00:00Z",
+    "source": "The Skeptic",
+    "category": "Tech",
+    "author": "Robyn Lowe",
+    "tags": [
+      "Veterinary Medicine",
+      "Wellness"
+    ],
+    "image": "",
+    "pinned": false
+  },
+  {
+    "id": "44474633ac81ea60f739247e657278b38a81b3a1",
+    "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+    "link": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+    "summary": "Joins growing list of megacorps including Uber, Walmart, and others learning about tokenomics",
+    "isoDate": "2026-12-04T09:30:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Paul Kunert",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=5261295&width=800",
+    "pinned": false
+  },
+  {
+    "id": "61e3d1a60b57e13442508408a9cba6a7d58a10e2",
+    "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+    "link": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+    "summary": "<span class=\"font-weight-bold m-font-weight-bold\">PARTNER CONTENT:</span> How to evaluate sovereign cloud infrastructure beyond certifications",
+    "isoDate": "2026-12-04T09:00:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Mustafa Isik",
+    "tags": [
+      "paas and iaas"
+    ],
+    "image": "https://image.theregister.com/?imageId=5312388&width=800",
+    "pinned": false
+  },
+  {
+    "id": "d78a3913ffa9239a7992efa8db12492c3a7bcc7f",
+    "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+    "link": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
+    "summary": "'This is a strategic call to arms. It is not a tactical emergency'",
+    "isoDate": "2026-12-04T08:45:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Jessica Lyons",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=262682&width=800",
+    "pinned": false
+  },
+  {
+    "id": "79936cf5bb0e0301f59a4572e0a93d98bb818964",
+    "title": "Jensen Huang did not wear a leather jacket for his Senate roasting",
+    "link": "https://www.theregister.com/legal/2026/12/04/jensen-huang-did-not-wear-a-leather-jacket-for-his-senate-roasting/5314486",
+    "summary": "The reinstated Nvidia CEO's amnesia over important details did not sit well with the US government's senior legislative body",
+    "isoDate": "2026-12-04T08:01:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Tobias Mann",
+    "tags": [
+      "legal"
+    ],
+    "image": "https://image.theregister.com/?imageId=5314518&width=800",
+    "pinned": false
+  },
+  {
     "id": "5955c86f062546491ee1ef268fc764e9e1815059",
     "title": "Working in an actual chocolate factory smelled great, but made maintenance a dark and bitter chore",
     "link": "https://www.theregister.com/on-prem/2026/12/04/working-in-an-actual-chocolate-factory-smelled-great-but-made-maintenance-a-dark-and-bitter-chore/5314186",
@@ -167,7 +473,7 @@
     "id": "fda339147fd45b1e345dcca1104cece75476f1dc",
     "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
     "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-    "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+    "summary": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
     "isoDate": "2026-12-03T22:27:30Z",
     "source": "Ars Technica",
     "category": "Tech",
@@ -1052,26 +1358,6 @@
     "pinned": false
   },
   {
-    "id": "5e47e844f4ba196f3b9da679688b78b15dd0974d",
-    "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-    "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-    "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
-    "isoDate": "2026-12-02T21:41:40Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Beth Mole",
-    "tags": [
-      "Health",
-      "army",
-      "detonation",
-      "Iowa",
-      "lead",
-      "lead azide"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-500x500.jpg",
-    "pinned": false
-  },
-  {
     "id": "a442a697928faf5d77669465bd431ffe378fadd4",
     "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
     "link": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
@@ -1112,238 +1398,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/2026/large.jpg/c41ca221ff62e59f5ec0c4e15bfdba3a/large.jpg",
-    "pinned": false
-  },
-  {
-    "id": "326b0609125cae7a34a4e88ea39f1daa0cc7a653",
-    "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-    "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-    "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-    "isoDate": "2026-12-02T20:35:19Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Jon Brodkin",
-    "tags": [
-      "Policy",
-      "Kalshi",
-      "new york",
-      "prediction market"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-500x500-1782751424.jpg",
-    "pinned": false
-  },
-  {
-    "id": "8d4b2b40e6cc5566604746ec7ca9e4d5c7ab9fd4",
-    "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
-    "link": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
-    "summary": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected",
-    "isoDate": "2026-12-02T20:23:33Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=261212&width=800",
-    "pinned": false
-  },
-  {
-    "id": "ef4d767e00547c993c92d793bd86b6666fa7a39e",
-    "title": "Italy fines security firm €2M for watching the watchmen",
-    "link": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
-    "summary": "Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches",
-    "isoDate": "2026-12-02T19:30:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=253340&width=800",
-    "pinned": false
-  },
-  {
-    "id": "291160505e8d71b949ded7c6cd165abbd7c1d5ad",
-    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-    "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-    "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-    "isoDate": "2026-12-02T19:21:36Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Ryan Whitwam",
-    "tags": [
-      "AI",
-      "Google",
-      "Artificial Intelligence",
-      "gemini 4",
-      "google"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "79d6c6da26047e6046c938b37c5a86b515a40f35",
-    "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
-    "summary": "Kibitizing with Claude doesn't mean you have to surrender your crown jewels",
-    "isoDate": "2026-12-02T18:41:14Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Thomas Claburn",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5314069&width=800",
-    "pinned": false
-  },
-  {
-    "id": "f0a1c82f8b0a7c76f5aa4e0a2f4a3a48774cf30f",
-    "title": "Scientists enlisted gamers to help uncover gut disease links in poop data",
-    "link": "https://www.theregister.com/science/2026/12/02/scientists-enlisted-gamers-to-help-uncover-gut-disease-links-in-poop-data/5314038",
-    "summary": "Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences",
-    "isoDate": "2026-12-02T17:34:45Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "science"
-    ],
-    "image": "https://image.theregister.com/?imageId=5314047&width=800",
-    "pinned": false
-  },
-  {
-    "id": "750e5a2d1ed88a12054f3747c9c637fb79a36477",
-    "title": "Starlink raises the safety bar, sending 1,000 satellites back to Earth",
-    "link": "https://www.theregister.com/offbeat/2026/12/02/starlink-raises-the-safety-bar-sending-1000-satellites-back-to-earth/5314032",
-    "summary": "SpaceX promises an oceanward exit, away from 'populated islands'",
-    "isoDate": "2026-12-02T16:46:31Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=257630&width=800",
-    "pinned": false
-  },
-  {
-    "id": "330c6d05c9a248de1fcf421b7abeb298387c528f",
-    "title": "You're welcome to Copilot, whether your administrator likes it or not",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/02/youre-welcome-to-copilot-whether-your-administrator-likes-it-or-not/5314006",
-    "summary": "Welcome email option dropped from Copilot license assignment",
-    "isoDate": "2026-12-02T16:03:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=261518&width=800",
-    "pinned": false
-  },
-  {
-    "id": "32264befaba83e9e559c932725d2e1689cdb007e",
-    "title": "HPE breathes new life into DDR4 memory in servers built for DDR5",
-    "link": "https://www.theregister.com/systems/2026/12/02/hpe-breathes-new-life-into-ddr4-memory-in-servers-built-for-ddr5/5313930",
-    "summary": "CXL expansion cards arrive next July alongside revamped refurbished hardware program and financing offers",
-    "isoDate": "2026-12-02T15:33:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "systems"
-    ],
-    "image": "https://image.theregister.com/?imageId=5259665&width=800",
-    "pinned": false
-  },
-  {
-    "id": "f503e834d7dad8b2e95e1af7f843511671a54c1f",
-    "title": "NHS shops around for its next data platform while keeping Palantir on board",
-    "link": "https://www.theregister.com/public-sector/2026/12/02/nhs-shops-around-for-its-next-data-platform-while-keeping-palantir-on-board/5313981",
-    "summary": "Supplier talks precede competition expected in late 2027, with incumbent eligible to bid",
-    "isoDate": "2026-12-02T14:33:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Lindsay Clark",
-    "tags": [
-      "public sector"
-    ],
-    "image": "https://image.theregister.com/?imageId=5240357&width=800",
-    "pinned": false
-  },
-  {
-    "id": "67c58abe588da99281525b6c00967736632afe0e",
-    "title": "Microsoft will now sell you Copilot without the 365 baggage",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
-    "summary": "Standalone business plan starts at $18 per user per month, billed annually, with Google Workspace plugins included",
-    "isoDate": "2026-12-02T13:29:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5230512&width=800",
-    "pinned": false
-  },
-  {
-    "id": "dba46f672b64aea706d9e1f5a97334ccb0eef781",
-    "title": "Rival hackers put BreachForums on the wrong side of a data dump",
-    "link": "https://www.theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957",
-    "summary": "More than 711,000 email addresses exposed, including registered users' details plus information shared in posts and private messages",
-    "isoDate": "2026-12-02T12:43:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "cyber-crime"
-    ],
-    "image": "https://image.theregister.com/?imageId=238474&width=800",
-    "pinned": false
-  },
-  {
-    "id": "5e921d70cf2b14e89850dc32eaf73058b6b424d4",
-    "title": "Capita pensions fiasco leaves nearly 100,000 waiting until 2029 for benefit options",
-    "link": "https://www.theregister.com/public-sector/2026/12/02/capita-pensions-fiasco-leaves-nearly-100000-waiting-until-2029-for-benefit-options/5313739",
-    "summary": "Civil service members face further delays addressing unlawful age discrimination, with corrections due by summer 2030",
-    "isoDate": "2026-12-02T11:46:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Lindsay Clark",
-    "tags": [
-      "public sector"
-    ],
-    "image": "https://image.theregister.com/?imageId=5239035&width=800",
-    "pinned": false
-  },
-  {
-    "id": "ca32b3c064eeb1d2c8c275519ae6453ddc9fed82",
-    "title": "Windows updates trigger false firewall alarms and garble Autodesk downloads",
-    "link": "https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924",
-    "summary": "Protection intact despite startup errors, while enterprise customers must contact Microsoft for a file corruption workaround",
-    "isoDate": "2026-12-02T11:08:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "os platforms"
-    ],
-    "image": "https://image.theregister.com/?imageId=5224005&width=800",
-    "pinned": false
-  },
-  {
-    "id": "656657b8817a129c7e538c1dac8846f71cb5ac59",
-    "title": "Microsoft veteran reminds devs that version control won't number their releases",
-    "link": "https://www.theregister.com/offbeat/2026/12/02/microsoft-veteran-reminds-devs-that-version-control-wont-number-their-releases/5313691",
-    "summary": "Comic Chat shipped different code bearing identical labels – Raymond Chen blames a missed publishing step",
-    "isoDate": "2026-12-02T10:15:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=1682894&width=800",
     "pinned": false
   },
   {
@@ -1676,75 +1730,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-approval-italy.png/f263e125e3d6397060c745c4feb4d612/tesla-fsd-approval-italy.jpg",
-    "pinned": false
-  },
-  {
-    "id": "7c8987de808391fb60966168892adeaa9dc555df",
-    "title": "Closer Look at Tesla's New Grouped Charger Pins in Update 2026.44 [VIDEO]",
-    "link": "https://www.notateslaapp.com/news/5097/closer-look-at-teslas-new-grouped-charger-pins-in-update-202644",
-    "summary": "Tesla’s 2026.44.1 update groups nearby chargers into one pin on the map and adds more third-party chargers in Europe. <a href=\"https://www.notateslaapp.com/news/5097/closer-look-at-teslas-new-grouped-charger-pins-in-update-202644\">Read More</a>",
-    "isoDate": "2026-11-27T15:00:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/tesla-supercharger-cluster-pins-2026-44.png/e76fda784fa9febb8f0c77786453a234/tesla-supercharger-cluster-pins-2026-44.jpg",
-    "pinned": false
-  },
-  {
-    "id": "8ef85c806578991f73f223b144ae0f97d90cb728",
-    "title": "First Look at Tesla's 'Manual Battery Preconditioning' in Update 2026.44.3.1 [PHOTOS]",
-    "link": "https://www.notateslaapp.com/news/5089/first-look-at-teslas-manual-battery-preconditioning-in-update-20264431-photos",
-    "summary": "Tesla update 2026.44.3.1 adds manual battery preconditioning for faster DC charging, with mobile controls requiring app version 4.63.0. <a href=\"https://www.notateslaapp.com/news/5089/first-look-at-teslas-manual-battery-preconditioning-in-update-20264431-photos\">Read More</a>",
-    "isoDate": "2026-11-27T14:45:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-battery-preconditioning-on.webp/de918e3c83920d5f0c4696b5c4947f22/tesla-battery-preconditioning-on.jpg",
-    "pinned": false
-  },
-  {
-    "id": "09331ef041c102ecec54b32da57781319bc52193",
-    "title": "The Skeptic Podcast – Episode 092",
-    "link": "https://www.skeptic.org.uk/2026/11/the-skeptic-podcast-episode-092/",
-    "summary": "<p>Featuring articles from Nick Garratt (January 2025), Edzard Ernst (June 2021), Gabriel Andrade (May 2025), and Jim Cliff (September 2025).</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/11/the-skeptic-podcast-episode-092/\">The Skeptic Podcast – Episode 092</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
-    "isoDate": "2026-11-27T11:00:00Z",
-    "source": "The Skeptic",
-    "category": "Tech",
-    "author": "The Skeptic Podcast",
-    "tags": [
-      "Podcast"
-    ],
-    "image": "",
-    "pinned": false
-  },
-  {
-    "id": "50965b19145756e08a01a4e595fa7589ff94fa1e",
-    "title": "The energy of thought",
-    "link": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
-    "summary": "<p><img alt=\"A person in a green coat looking at a ceiling installation in a modern, minimalist room with frosted glass walls.\" src=\"https://images.aeonmedia.co/images/c26f206d-2e06-4e5b-8156-0d964a42cffc/essay-main-gettyimages-2247445825.jpg?width=1200&amp;quality=75&amp;format=auto\" /></p><p>We have an astonishing number of models of how the mind works. All of them neglect something essential</p><p><em>- by David Colaço & Philipp Haueis</em></p><p><a href=\"https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something\">Read on Aeon</a></p>",
-    "isoDate": "2026-11-27T11:00:00Z",
-    "source": "Aeon",
-    "category": "Long Reads",
-    "author": "David Colaço & Philipp Haueis",
-    "tags": [],
-    "image": "",
-    "pinned": false
-  },
-  {
-    "id": "c7295137a3bcc15c54ae1d7119e409d956324b5c",
-    "title": "The AI Disclosure tax: where transparency becomes an invitation to judge, and punish",
-    "link": "https://www.skeptic.org.uk/2026/11/the-ai-disclosure-tax-where-transparency-becomes-an-invitation-to-judge-and-punish/",
-    "summary": "<p>People often claim to want transparency and disclosure over the use of AI - but the data shows that AI disclosure usually attracts punishment.</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/11/the-ai-disclosure-tax-where-transparency-becomes-an-invitation-to-judge-and-punish/\">The AI Disclosure tax: where transparency becomes an invitation to judge, and punish</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
-    "isoDate": "2026-11-27T10:00:00Z",
-    "source": "The Skeptic",
-    "category": "Tech",
-    "author": "Aaron Rabinowitz",
-    "tags": [
-      "Technology"
-    ],
-    "image": "",
     "pinned": false
   }
 ]
