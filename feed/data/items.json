@@ -1,5 +1,61 @@
 [
   {
+    "id": "81d6ea07747ea20dd6e84f9783c94a18f6f785b2",
+    "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+    "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+    "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+    "isoDate": "2026-12-14T01:08:39Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Simon Sharwood",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=5316296&width=800",
+    "pinned": false
+  },
+  {
+    "id": "b44a9bacc2f2465c97df49709210889092ac2a40",
+    "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+    "link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+    "summary": "Looks like a bad update is the cause rather than an AI-powered cyberattack",
+    "isoDate": "2026-12-13T22:22:10Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Simon Sharwood",
+    "tags": [
+      "off-prem"
+    ],
+    "image": "https://image.theregister.com/?imageId=257741&width=800",
+    "pinned": false
+  },
+  {
+    "id": "2b70f4e381e68e0b03af5e46a3913d643035c2fa",
+    "title": "FSD V15’s Undocumented Features Tesla Didn’t Tell You About",
+    "link": "https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn",
+    "summary": "FSD v15 has hidden changes Tesla didn’t mention, including quieter turn signals, a “Reality” button, a swipe gesture for Calm Mode, and no Dumb Summon. <a href=\"https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn\">Read More</a>",
+    "isoDate": "2026-12-13T15:00:00Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-17.webp/169a9b539ce9b4d3515ec8594fc64beb/tesla-reality-view-17.jpg",
+    "pinned": false
+  },
+  {
+    "id": "8c7648b3c3d094a46b972e38dcd9877596dceb6d",
+    "title": "Tesla FSD V15.1.1 With Holiday Update Release Notes (2026.44.25.6)",
+    "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.6/release-notes",
+    "summary": "We take a look at the release notes and what's new in Tesla update 2026.44.25.6. <a href=\"https://www.notateslaapp.com/software-updates/version/2026.44.25.6/release-notes\">Read More</a>",
+    "isoDate": "2026-12-13T13:15:05Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.38/fsd-supervised-v1501.png/9a3077f1f06b19defc512d2d85b0d373/fsd-supervised-v1501.jpg",
+    "pinned": false
+  },
+  {
     "id": "7a1aaebd3320a218ec816914630701ec6dfc561d",
     "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
     "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
@@ -1352,21 +1408,6 @@
     "pinned": false
   },
   {
-    "id": "402081571b9a34c25e9f853d95ef17f4ba2da145",
-    "title": "US satellites sneak a peek inside China's secretive spaceplane",
-    "link": "https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575",
-    "summary": "Vantor images reveal an open payload bay, a deployed solar array, and hardware analysts have yet to identify",
-    "isoDate": "2026-12-09T14:45:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=5316204&width=800",
-    "pinned": false
-  },
-  {
     "id": "1b6ece7737c46e563625486e1b3c4fc2188e7d50",
     "title": "Tesla Revamps TIDAL App With 2026 Holiday Update: Unlimited Downloads, Gapless Playback and More",
     "link": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
@@ -1377,21 +1418,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-tidal-app-1.webp/664053084bd41d8ba3a6d852f4671a25/tesla-tidal-app-1.jpg",
-    "pinned": false
-  },
-  {
-    "id": "66e219ef70148ee3dab693e86b0c044c849dde40",
-    "title": "Cloudflare hikes R2 storage prices 23%, keeps egress free",
-    "link": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
-    "summary": "Hardware costs take the blame as new subscribers pay more from January, existing customers from March",
-    "isoDate": "2026-12-09T14:03:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "saas"
-    ],
-    "image": "https://image.theregister.com/?imageId=253889&width=800",
     "pinned": false
   },
   {
@@ -1634,19 +1660,6 @@
       "Science"
     ],
     "image": "",
-    "pinned": false
-  },
-  {
-    "id": "ffe43f5a66a95d24df2623f93492f03ace2b4607",
-    "title": "FSD 14.3.13 Europe Release Notes (Update 2026.45.3.1)",
-    "link": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
-    "summary": "We take a look at the release notes and what's new in Tesla update 2026.45.3.1. <a href=\"https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes\">Read More</a>",
-    "isoDate": "2026-12-06T18:40:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.45/tesla-assisted-driving.png/6ee578a3c76bfc957408c1bfbddfc0e7/tesla-assisted-driving.jpg",
     "pinned": false
   }
 ]
