@@ -1,5 +1,347 @@
 [
   {
+    "id": "b1aec8f624958a1152cc8fb15f2f29ffb88597b7",
+    "title": "Some RIPE Atlas location reports have been off the map for years",
+    "link": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+    "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
+    "isoDate": "2026-12-16T06:13:40Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Simon Sharwood",
+    "tags": [
+      "networks"
+    ],
+    "image": "https://image.theregister.com/?imageId=1684106&width=800",
+    "pinned": false
+  },
+  {
+    "id": "529869b17206bd0e3534a19b82be05e8bcca47a0",
+    "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+    "link": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+    "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+    "isoDate": "2026-12-16T03:50:45Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Simon Sharwood",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=253100&width=800",
+    "pinned": false
+  },
+  {
+    "id": "0abd2288d787e172c3026dcdffea5d26eddb25ea",
+    "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+    "link": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+    "summary": "Meet 'dynamic weird machine programming'",
+    "isoDate": "2026-12-16T00:27:41Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Thomas Claburn",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=5316884&width=800",
+    "pinned": false
+  },
+  {
+    "id": "f5fbc537c9009b04c11197d02efa305f30fb433c",
+    "title": "Everything New with Grok in Tesla's Holiday Update: New Voices, No Wake Word on Intel, Premium Connectivity Not Required",
+    "link": "https://www.notateslaapp.com/news/5208/everything-new-with-grok-in-teslas-holiday-update-more-voices-works-without-premium-connectivity-more",
+    "summary": "The Holiday Update drops Grok’s Premium Connectivity requirement and adds new voices, shorter answers, and more voice commands. <a href=\"https://www.notateslaapp.com/news/5208/everything-new-with-grok-in-teslas-holiday-update-more-voices-works-without-premium-connectivity-more\">Read More</a>",
+    "isoDate": "2026-12-15T23:57:00Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/grok-settings-voice.webp/213c0f8a74ae143f358bec95b84e4d0d/grok-settings-voice.jpg",
+    "pinned": false
+  },
+  {
+    "id": "33bebbd34f6555217dc14e8c13f1e4bcd3379dfb",
+    "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+    "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+    "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+    "isoDate": "2026-12-15T23:33:33Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Beth Mole",
+    "tags": [
+      "Health",
+      "blood test",
+      "cancer",
+      "fda",
+      "Galleri",
+      "GRAIL"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "2ca063c540268115669d01969f729dfc95cebc8a",
+    "title": "Tesla’s Santa Mode Now Greets People Who Walk Up to Your Car",
+    "link": "https://www.notateslaapp.com/news/5207/teslas-santa-mode-now-greets-people-who-walk-up-to-your-car",
+    "summary": "Santa Mode’s Spread Cheer plays a jingle when you leave and holiday sounds when people approach your parked Tesla. Here’s how it works. <a href=\"https://www.notateslaapp.com/news/5207/teslas-santa-mode-now-greets-people-who-walk-up-to-your-car\">Read More</a>",
+    "isoDate": "2026-12-15T22:44:00Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026-holiday-update-santa-mode.webp/40c857fe85b369fe99dd85f7f9ac1ae1/2026-holiday-update-santa-mode.jpg",
+    "pinned": false
+  },
+  {
+    "id": "803a3ef1aab7b3327c901a13b323f6ff46b5f95c",
+    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+    "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+    "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+    "isoDate": "2026-12-15T22:21:04Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Jessica Lyons",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=5263225&width=800",
+    "pinned": false
+  },
+  {
+    "id": "a9145b123de6c7308ee9bbf0e096d37ba7b7a855",
+    "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+    "link": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+    "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
+    "isoDate": "2026-12-15T21:58:23Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Brandon Vigliarolo",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=233597&width=800",
+    "pinned": false
+  },
+  {
+    "id": "d5e91917cecf98dd64afbd08133bc8dd9ea70e5a",
+    "title": "Musk: Tesla FSD Approval in the U.K. ‘Probably’ Coming by March 2027",
+    "link": "https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027",
+    "summary": "Musk says FSD will “probably” be approved in the U.K. by early 2027. Here’s why the EU approval doesn’t automatically cover Britain. <a href=\"https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027\">Read More</a>",
+    "isoDate": "2026-12-15T21:42:00Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-uk-approval-hero.webp/50e4f99b0fb73e682059a4422016eb09/tesla-fsd-uk-approval-hero.jpg",
+    "pinned": false
+  },
+  {
+    "id": "42b72d9d60753c37488c9abb84221f051887fe05",
+    "title": "I spy with my little AI",
+    "link": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+    "summary": "Bots are faster and cheaper than private investigators",
+    "isoDate": "2026-12-15T21:08:31Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Thomas Claburn",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=5316842&width=800",
+    "pinned": false
+  },
+  {
+    "id": "ad827f8cad786a1a1f85266046e12404f322a41f",
+    "title": "Tesla Brings Halloween Mode and Tron Mode to FSD V15's Reality View",
+    "link": "https://www.notateslaapp.com/news/5205/tesla-brings-halloween-mode-and-tron-mode-to-fsd-v15s-reality-view",
+    "summary": "Halloween Mode and Tron Mode now work with FSD v15’s Reality View, turning your car into a ghost or a Light Cycle. <a href=\"https://www.notateslaapp.com/news/5205/tesla-brings-halloween-mode-and-tron-mode-to-fsd-v15s-reality-view\">Read More</a>",
+    "isoDate": "2026-12-15T20:35:00Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-halloween-mode-fsd-v15-1-1.webp/51aaff34e4e1a6ef1855dc7cdd5a9e5b/tesla-reality-view-halloween-mode-fsd-v15-1-1.jpg",
+    "pinned": false
+  },
+  {
+    "id": "0b9df5d6f580067383add4461cbbafc1f74573c3",
+    "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+    "link": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+    "summary": "Crims put victim discovery on autopilot",
+    "isoDate": "2026-12-15T19:44:59Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Jessica Lyons",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=5316835&width=800",
+    "pinned": false
+  },
+  {
+    "id": "cbe4493917b1a3c9cb2bd9284128c10751b3c518",
+    "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+    "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+    "summary": "Cases of the parasitic flies have tripled since the start of November.",
+    "isoDate": "2026-12-15T19:44:38Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Beth Mole",
+    "tags": [
+      "Health",
+      "screwworm",
+      "texas",
+      "USDA"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae-500x372.png",
+    "pinned": false
+  },
+  {
+    "id": "901a18ca3a600a7fc80c59fcb8d371be0f6d3597",
+    "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+    "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+    "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+    "isoDate": "2026-12-15T18:49:20Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Jeremy Hsu",
+    "tags": [
+      "AI",
+      "Tech",
+      "ai data centers",
+      "ai scraping",
+      "ai servers",
+      "data centers",
+      "hardware cost",
+      "servers",
+      "web servers",
+      "Wikimedia",
+      "Wikimedia Enterprise",
+      "Wikimedia Foundation",
+      "wikipedia"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-500x500.jpeg",
+    "pinned": false
+  },
+  {
+    "id": "581ba0cf82fdaf76c4387f395186b33ddb93649c",
+    "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+    "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+    "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
+    "isoDate": "2026-12-15T18:38:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Lindsay Clark",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=5225140&width=800",
+    "pinned": false
+  },
+  {
+    "id": "dd62653e3d0539baab535eb3a63b72834460b25e",
+    "title": "Tesla FSD Approved Across the EU, Rollout Starts in January",
+    "link": "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january",
+    "summary": "EU countries voted to approve Tesla Assisted Driving across the bloc. Rollout starts once the Commission publishes its decision in January. <a href=\"https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january\">Read More</a>",
+    "isoDate": "2026-12-15T18:35:00Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd_supervised-europe.jpeg/492d66d27be5d6ded4a40cda719c8397/fsd_supervised-europe.jpg",
+    "pinned": false
+  },
+  {
+    "id": "a7813bcbc11538982eb6353334b40ceb3d3c4ee7",
+    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+    "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+    "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+    "isoDate": "2026-12-15T18:00:31Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Ryan Whitwam",
+    "tags": [
+      "AI",
+      "Google",
+      "AI music",
+      "Artificial Intelligence",
+      "google",
+      "lyria 4"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "3c81b638093ca0ccc965e8cc8986aff1d3c08804",
+    "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+    "link": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+    "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help",
+    "isoDate": "2026-12-15T17:59:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Brandon Vigliarolo",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=241339&width=800",
+    "pinned": false
+  },
+  {
+    "id": "4eafc3202637e1e1ef71ee4609d6f9142276f762",
+    "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+    "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+    "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
+    "isoDate": "2026-12-15T17:39:31Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Jon Brodkin",
+    "tags": [
+      "Policy",
+      "cftc",
+      "Kalshi",
+      "polymarket",
+      "prediction markets"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "1d17647e2bf465c7469946dd43725085bbd05a4e",
+    "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+    "link": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+    "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
+    "isoDate": "2026-12-15T17:33:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Carly Page",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=5316712&width=800",
+    "pinned": false
+  },
+  {
+    "id": "78ea7fe20efa327f663c68b5beec45abca1b1d1d",
+    "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+    "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+    "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+    "isoDate": "2026-12-15T17:03:32Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Kiona N. Smith",
+    "tags": [
+      "Science",
+      "anthropology",
+      "Archaeology",
+      "bone tools",
+      "leatherworking",
+      "Neanderthals",
+      "ocher",
+      "paleoanthropology",
+      "paleolithic"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-500x500-1797348615.jpg",
+    "pinned": false
+  },
+  {
     "id": "d052001a2b865f8b4bacb83d9c12bd54830bace6",
     "title": "Windows 11 throws a TPM tantrum after November update",
     "link": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
@@ -37,7 +379,7 @@
     "isoDate": "2026-12-15T15:33:28Z",
     "source": "Ars Technica",
     "category": "Tech",
-    "author": "Rick Thoman, Matthew L. Druckenmiller, Twila A. Moon",
+    "author": "Rick Thoman, Matthew L. Druckenmiller, Twila A. Moon, The Conversation",
     "tags": [
       "Science",
       "global warming",
@@ -285,6 +627,19 @@
       "systems"
     ],
     "image": "https://image.theregister.com/?imageId=5224165&width=800",
+    "pinned": false
+  },
+  {
+    "id": "1da2bf6d1423cfb6164689aea7f2cded5a75f796",
+    "title": "Tesla FSD V15.1.2 With Holiday Update Release Notes (2026.44.25.7)",
+    "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.7/release-notes",
+    "summary": "We take a look at the release notes and what's new in Tesla update 2026.44.25.7. <a href=\"https://www.notateslaapp.com/software-updates/version/2026.44.25.7/release-notes\">Read More</a>",
+    "isoDate": "2026-12-15T00:17:58Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.38/fsd-supervised-v1501.png/9a3077f1f06b19defc512d2d85b0d373/fsd-supervised-v1501.jpg",
     "pinned": false
   },
   {
@@ -712,25 +1067,6 @@
     "pinned": false
   },
   {
-    "id": "1bea0156f764223971467af63c98c8db7bef5db4",
-    "title": "The free Gemini Agent begins rolling out in Gemini app today",
-    "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-    "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-    "isoDate": "2026-12-14T17:00:04Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Ryan Whitwam",
-    "tags": [
-      "AI",
-      "Google",
-      "Artificial Intelligence",
-      "gemini",
-      "google"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-500x500.jpg",
-    "pinned": false
-  },
-  {
     "id": "dc9984f0b21a04bb13c17c2cd7adf37d0bcc3882",
     "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
     "link": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
@@ -759,25 +1095,6 @@
     "pinned": false
   },
   {
-    "id": "915bbf318b1cf463047cc2348fce8e6f7f2633cc",
-    "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-    "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-    "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-    "isoDate": "2026-12-14T15:38:29Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Javier Carbajal",
-    "tags": [
-      "Science",
-      "exop;anets",
-      "extraterrestrial life",
-      "syndication",
-      "TRAPPIST-1"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist-500x500.webp",
-    "pinned": false
-  },
-  {
     "id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
     "title": "Users report December Windows 11 update falling at the final hurdle",
     "link": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
@@ -790,25 +1107,6 @@
       "os platforms"
     ],
     "image": "https://image.theregister.com/?imageId=226129&width=800",
-    "pinned": false
-  },
-  {
-    "id": "d024a481af4ecb325acbe3222b827bf41597a98c",
-    "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-    "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-    "summary": "\"We look forward to working with NASA.\"",
-    "isoDate": "2026-12-14T14:59:03Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Eric Berger",
-    "tags": [
-      "Space",
-      "artemis accords",
-      "Kazakhstan",
-      "NASA",
-      "space"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580-500x500.jpg",
     "pinned": false
   },
   {
@@ -854,31 +1152,6 @@
       "cyber-crime"
     ],
     "image": "https://image.theregister.com/?imageId=5316372&width=800",
-    "pinned": false
-  },
-  {
-    "id": "c1ef8c1715ffda79517b736d824a11a3a7d639b2",
-    "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-    "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-    "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-    "isoDate": "2026-12-14T12:00:59Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Ashley Belanger",
-    "tags": [
-      "AI",
-      "Features",
-      "Policy",
-      "AI training",
-      "bankruptcy",
-      "Consumer protection",
-      "FTC",
-      "google",
-      "Identity theft",
-      "online privacy",
-      "spirit airlines"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-500x500-1796667536.jpg",
     "pinned": false
   },
   {
@@ -1069,24 +1342,6 @@
     "pinned": false
   },
   {
-    "id": "7a1aaebd3320a218ec816914630701ec6dfc561d",
-    "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-    "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-    "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-    "isoDate": "2026-12-13T12:05:14Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Amisha Kumar, Inside Climate News",
-    "tags": [
-      "Science",
-      "disease outbreak",
-      "El Niño",
-      "syndication"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-500x500.jpg",
-    "pinned": false
-  },
-  {
     "id": "972a9ce7ae63f7f8bd2eca2cc2e15dda569f3654",
     "title": "Voyager 1 resumes talking to engineers after a computer reset",
     "link": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
@@ -1180,24 +1435,6 @@
     "pinned": false
   },
   {
-    "id": "29b74d651fbb3eed8a8698abfd8973d60009558c",
-    "title": "For sale: Custom space program, ready to launch",
-    "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-    "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-    "isoDate": "2026-12-12T12:11:14Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Sarah Scoles, Undark Magazine",
-    "tags": [
-      "Space",
-      "space program",
-      "syndication",
-      "vantor"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-500x500.jpg",
-    "pinned": false
-  },
-  {
     "id": "0341f5b2e89ca0af8eacbda4af8d8faddd141eda",
     "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
     "link": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
@@ -1226,21 +1463,6 @@
     "pinned": false
   },
   {
-    "id": "35f5d94cbb258fe310cdead796f8edc43dafda15",
-    "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-    "link": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-    "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
-    "isoDate": "2026-12-11T21:56:04Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Tobias Mann",
-    "tags": [
-      "systems"
-    ],
-    "image": "https://image.theregister.com/?imageId=5298012&width=800",
-    "pinned": false
-  },
-  {
     "id": "a5a69306ca279cb3c98f2bfff4ca843a3942bdad",
     "title": "Tesla Launches Cybercab Rides in Miami for Just $5",
     "link": "https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5",
@@ -1251,21 +1473,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-robotaxi-cybercab-miami-launch-1797024869.webp/75e139cebd853d957ecd627271d93ee7/tesla-robotaxi-cybercab-miami-launch-1797024869.jpg",
-    "pinned": false
-  },
-  {
-    "id": "cc911b581f27512f6d0b374bf98e903876ca3b24",
-    "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-    "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-    "isoDate": "2026-12-11T21:14:28Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5316242&width=800",
     "pinned": false
   },
   {
@@ -1282,21 +1489,6 @@
     "pinned": false
   },
   {
-    "id": "dc365c7d681fbd856a2d67f136727dc4eb74c926",
-    "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-    "link": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-    "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells <span class=\"italic m-italic\">The Reg</span>",
-    "isoDate": "2026-12-11T19:31:02Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Jessica Lyons",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5314340&width=800",
-    "pinned": false
-  },
-  {
     "id": "0c32eb9879590dbd0c405c9f15b357a84f0bf2d8",
     "title": "Tesla Drastically Improves Performance on Intel Vehicles With Update 2026.44.3.2",
     "link": "https://www.notateslaapp.com/news/5174/tesla-intel-cars-gain-drastically-improved-performance",
@@ -1310,36 +1502,6 @@
     "pinned": false
   },
   {
-    "id": "d2f0d923e973997d184c034fdc6a7ecd2dfd278c",
-    "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-    "link": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
-    "summary": "Repo slinger softens prompt language but leaves admins without an opt-out",
-    "isoDate": "2026-12-11T17:56:49Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=4093858&width=800",
-    "pinned": false
-  },
-  {
-    "id": "db475f851375142cd1efe77c4fe90f6d9a7a44c7",
-    "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
-    "link": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-    "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
-    "isoDate": "2026-12-11T15:48:14Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5316165&width=800",
-    "pinned": false
-  },
-  {
     "id": "1815c913e5bf1758798b9036259b59a5241b54f6",
     "title": "Tesla Explains Why the Legacy Model S and Model X Receive Fewer Features",
     "link": "https://www.notateslaapp.com/news/5173/tesla-explains-why-the-legacy-model-s-and-model-x-receive-fewer-features",
@@ -1350,36 +1512,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/model-s-model-x-driver-display-intrument-cluster.webp/54398c8faa66d155920381b653a5e297/model-s-model-x-driver-display-intrument-cluster.jpg",
-    "pinned": false
-  },
-  {
-    "id": "f14eb58de81bcca38aad7e12974f62b476d995d0",
-    "title": "VIP passports exposed by Swiss cheese border security",
-    "link": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-    "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-    "isoDate": "2026-12-11T14:01:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=253170&width=800",
-    "pinned": false
-  },
-  {
-    "id": "8cba5a3ca0cef5e176c0d842f68b1d338cf741c3",
-    "title": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
-    "link": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
-    "summary": "Buyers spent $227.6B in Q3, with GPU-accelerated systems accounting for 57%",
-    "isoDate": "2026-12-11T13:26:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "systems"
-    ],
-    "image": "https://image.theregister.com/?imageId=5312623&width=800",
     "pinned": false
   },
   {
@@ -1595,71 +1727,6 @@
       "Supplements"
     ],
     "image": "",
-    "pinned": false
-  },
-  {
-    "id": "2b442faa424a764588a0a27f2da13bf5ebbf8ace",
-    "title": "Tesla Announces 2026 Holiday Update: FSD V15, Grok on Intel, Car Decals & More",
-    "link": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more",
-    "summary": "Tesla’s 2026 Holiday Update adds FSD v15, Grok on Intel, Grok texting, decals, XL font, HBO Max, and more. Here’s which cars get what. <a href=\"https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more\">Read More</a>",
-    "isoDate": "2026-12-08T21:30:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026-holiday-update-hero.webp/f20c98aabc81d54857714bb9848e8838/2026-holiday-update-hero.jpg",
-    "pinned": false
-  },
-  {
-    "id": "b3b1a7ab5ae118f6d4c3d8aa1257bc3b88c4fd31",
-    "title": "Tesla Diner Is Getting a 15-Foot Neon Sign",
-    "link": "https://www.notateslaapp.com/news/5155/tesla-diner-is-getting-a-15-foot-neon-sign",
-    "summary": "Tesla filed permits for a 15-foot neon lightning bolt sign at the Hollywood Diner. Here’s what it looks like and where it’ll go. <a href=\"https://www.notateslaapp.com/news/5155/tesla-diner-is-getting-a-15-foot-neon-sign\">Read More</a>",
-    "isoDate": "2026-12-08T20:29:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-diner-sign.webp/47ad97ebae228ba4d0e314739be8148b/tesla-diner-sign.jpg",
-    "pinned": false
-  },
-  {
-    "id": "bc634aa91092a461d1c6597bdee93ef17267c7b0",
-    "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
-    "link": "https://www.notateslaapp.com/news/5153/tesla-debuts-first-fsd-simulator-at-store",
-    "summary": "Tesla’s new FSD simulator puts visitors in a roofless Model Y with Reality View and a wraparound screen showing real FSD drives. <a href=\"https://www.notateslaapp.com/news/5153/tesla-debuts-first-fsd-simulator-at-store\">Read More</a>",
-    "isoDate": "2026-12-08T19:12:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-simulator-santana-row-hero.png/568134e2c4f713c0896b29a6299cbd83/fsd-simulator-santana-row-hero.jpg",
-    "pinned": false
-  },
-  {
-    "id": "29d1527b4a270cb6dba0238631dc6356948c0a43",
-    "title": "Screen Mirroring Is Coming to Teslas: A Look at the Possibilities",
-    "link": "https://www.notateslaapp.com/news/5151/screen-mirroring-is-coming-to-teslas-a-look-at-the-possibilities",
-    "summary": "Musk confirms screen mirroring is coming to Tesla. Here’s how AirPlay, Google Cast, and Miracast could work, and why it may arrive with CarPlay. <a href=\"https://www.notateslaapp.com/news/5151/screen-mirroring-is-coming-to-teslas-a-look-at-the-possibilities\">Read More</a>",
-    "isoDate": "2026-12-08T17:40:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-airplay-implementation-render.webp/31c5abc761ed7ca68935a859110387ca/tesla-airplay-implementation-render.jpg",
-    "pinned": false
-  },
-  {
-    "id": "af4e70154f118e6da22f161afad759c4761030a6",
-    "title": "Tesla Teases 2026 Holiday Update and New Santa Mode",
-    "link": "https://www.notateslaapp.com/news/5150/tesla-teases-its-2026-holiday-update-and-we-could-see-the-feature-list-this-week",
-    "summary": "Tesla is teasing its 2026 Holiday Update. Last year’s rollout points to a possible reveal this week, with phone mirroring, Automations and Grok on Intel in play. <a href=\"https://www.notateslaapp.com/news/5150/tesla-teases-its-2026-holiday-update-and-we-could-see-the-feature-list-this-week\">Read More</a>",
-    "isoDate": "2026-12-08T17:39:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-reality-view-santa-mode-concept.webp/6cf70ea479bbb231cbb519ef89723a17/fsd-reality-view-santa-mode-concept.jpg",
     "pinned": false
   }
 ]
