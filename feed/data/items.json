@@ -1,7 +1,72 @@
 [
   {
+    "id": "c32e81e0c05c4feab91e371b82236de51e4805fc",
+    "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+    "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+    "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+    "isoDate": "2026-12-16T22:06:52Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Brandon Vigliarolo",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=5314884&width=800",
+    "pinned": false
+  },
+  {
+    "id": "48acfc70cd95e0c48a6ccb7af9e068f12dc5bc33",
+    "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+    "link": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+    "summary": "Chipmakers earmark nearly $100B for new fab capacity",
+    "isoDate": "2026-12-16T21:21:28Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Tobias Mann",
+    "tags": [
+      "public sector"
+    ],
+    "image": "https://image.theregister.com/?imageId=4094158&width=800",
+    "pinned": false
+  },
+  {
+    "id": "d5903c4e355e2201e4725543f199dfbc87ef2589",
+    "title": "Undertext promises to record whether work came from humans or bots",
+    "link": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+    "summary": "Instead of detecting AI, we could document human work",
+    "isoDate": "2026-12-16T21:03:34Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Thomas Claburn",
+    "tags": [
+      "ai and ml"
+    ],
+    "image": "https://image.theregister.com/?imageId=5317160&width=800",
+    "pinned": false
+  },
+  {
+    "id": "97685013c54ce2b8e3cb8859bad3ba3aa7256963",
+    "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+    "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+    "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+    "isoDate": "2026-12-16T19:46:55Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Scharon Harding",
+    "tags": [
+      "Tech",
+      "Hisense",
+      "LG",
+      "Samsung",
+      "tcl",
+      "TVs"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-500x500.jpg",
+    "pinned": false
+  },
+  {
     "id": "29f276b729dc1faaabb3c62e33d0a8ca2f661833",
-    "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
     "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
     "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
     "isoDate": "2026-12-16T18:47:34Z",
@@ -29,6 +94,36 @@
       "whatsapp"
     ],
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "41481f36eccc5754d097b783f567d3aceec32b16",
+    "title": "Critical Fortinet authentication bypass flaw under attack",
+    "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+    "summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
+    "isoDate": "2026-12-16T18:26:52Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Jessica Lyons",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=5244089&width=800",
+    "pinned": false
+  },
+  {
+    "id": "d49ba5ac55636730ea158ca757854071bbd43c2a",
+    "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+    "link": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+    "summary": "'Sophisticated criminal syndicate' believed to be behind <span class=\"strikethrough\">Grand Theft Auto mission</span> real-life plot to steal tractor-trailer loads of AI hardware",
+    "isoDate": "2026-12-16T18:08:14Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Brandon Vigliarolo",
+    "tags": [
+      "offbeat"
+    ],
+    "image": "https://image.theregister.com/?imageId=5317112&width=800",
     "pinned": false
   },
   {
@@ -1122,28 +1217,6 @@
     "pinned": false
   },
   {
-    "id": "91ce356abc309e52198b9e9af74d80751452b575",
-    "title": "The looming shortage of astronaut transportation is no longer theoretical",
-    "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-    "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
-    "isoDate": "2026-12-14T20:12:41Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Eric Berger",
-    "tags": [
-      "Space",
-      "axiom",
-      "dragon",
-      "NASA",
-      "space",
-      "spacex",
-      "vast",
-      "Voyager"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-500x500.jpg",
-    "pinned": false
-  },
-  {
     "id": "52143361ca773501fc0afb60128f7648b5e33300",
     "title": "Tesla Retires Voice Commands, Grok No Longer Requires Premium Connectivity",
     "link": "https://www.notateslaapp.com/news/5198/tesla-retires-voice-commands-grok-now-opens-with-one-tap",
@@ -1273,21 +1346,6 @@
     "pinned": false
   },
   {
-    "id": "dc9984f0b21a04bb13c17c2cd7adf37d0bcc3882",
-    "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
-    "link": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
-    "summary": "Predator spyware has been central to egregious digital privacy violations worldwide",
-    "isoDate": "2026-12-14T16:34:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=4093990&width=800",
-    "pinned": false
-  },
-  {
     "id": "b3626bcca347aaf92f4a695aebf38e225afcce1f",
     "title": "Tesla App 4.63.5: Play Music Through App, Upload Decals, Game Controller, Unreal Visuals and More",
     "link": "https://www.notateslaapp.com/tesla-app-updates/version/4.63.5/release-notes",
@@ -1298,51 +1356,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-music-search-and-playback-holiday-update.png/079559a18ad33d0f50caec6874bda0cb/tesla-app-music-search-and-playback-holiday-update.jpg",
-    "pinned": false
-  },
-  {
-    "id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
-    "title": "Users report December Windows 11 update falling at the final hurdle",
-    "link": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
-    "summary": "Some PCs reach 99% before failing, with October's preview release under suspicion",
-    "isoDate": "2026-12-14T15:15:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "os platforms"
-    ],
-    "image": "https://image.theregister.com/?imageId=226129&width=800",
-    "pinned": false
-  },
-  {
-    "id": "c7e8b7d3635479801b122358f721d874eea70144",
-    "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-    "link": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
-    "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
-    "isoDate": "2026-12-14T14:31:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Carly Page",
-    "tags": [
-      "cyber-crime"
-    ],
-    "image": "https://image.theregister.com/?imageId=5315749&width=800",
-    "pinned": false
-  },
-  {
-    "id": "f306b30854e6629533ac37532bf850ef2b68ad21",
-    "title": "UK watchdog pulls the plug on £2B Netomnia takeover",
-    "link": "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
-    "summary": "CMA rejects nexfibre's stronger Openreach challenger pitch, warning of higher prices and weaker competition",
-    "isoDate": "2026-12-14T13:34:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "networks"
-    ],
-    "image": "https://image.theregister.com/?imageId=226090&width=800",
     "pinned": false
   },
   {
@@ -1674,45 +1687,6 @@
     "author": "Nathalie Pettorelli",
     "tags": [],
     "image": "",
-    "pinned": false
-  },
-  {
-    "id": "52c1cf960dc722d1881ad619aa224b9823787f23",
-    "title": "Tesla’s 2026 Holiday Update Adds Live Scores & New Layout to SiriusXM",
-    "link": "https://www.notateslaapp.com/news/5167/teslas-2026-holiday-update-adds-live-scores-to-siriusxm",
-    "summary": "Tesla’s 2026 Holiday Update gives SiriusXM Sports a new layout and live scores during games. Here’s what to expect on Intel and AMD vehicles. <a href=\"https://www.notateslaapp.com/news/5167/teslas-2026-holiday-update-adds-live-scores-to-siriusxm\">Read More</a>",
-    "isoDate": "2026-12-09T22:22:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2024/siriusxm-tesla-for-you.jpg/95f9ec58ea347727a4ecd2a5c5d696c1/siriusxm-tesla-for-you.jpg",
-    "pinned": false
-  },
-  {
-    "id": "d95110c0bfad86f4139e8d9f5286e33be3634eff",
-    "title": "Tesla Starts Rolling Out FSD V15.1 to Employees, Supporting Model 3 and Cybertruck [VIDEO]",
-    "link": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
-    "summary": "FSD v15.1 is rolling out to Tesla employees with software update 2026.44.25.5, with Reality View now running on vehicles other than the Model Y. <a href=\"https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models\">Read More</a>",
-    "isoDate": "2026-12-09T21:33:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/cybertruck-fsd-v151.webp/f9a846094fe9698ef2d3a039af3d2d16/cybertruck-fsd-v151.jpg",
-    "pinned": false
-  },
-  {
-    "id": "cb283e70c041906f8b914ae20464b8ce882c6f75",
-    "title": "Rivian Takes on Tesla FSD With New Point to Point Feature: Rivian's Autonomy Day 2026 Recap",
-    "link": "https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more",
-    "summary": "Rivian’s Autonomy & AI Day brought a Point to Point timeline, the D2 Uber robotaxi, Claude in the car, and more. Here’s everything that was announced. <a href=\"https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more\">Read More</a>",
-    "isoDate": "2026-12-09T20:34:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rivian-autonomy-&-ai-day-2026-_-livestream-15-2-screenshot.webp/2e7e1f457bf5fac8dd1388874528fd13/rivian-autonomy-&-ai-day-2026-_-livestream-15-2-screenshot.jpg",
     "pinned": false
   }
 ]
