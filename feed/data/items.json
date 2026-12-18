@@ -1,5 +1,141 @@
 [
   {
+    "id": "e158046cd02888e2fbf8a58361b12b363bd803d0",
+    "title": "Enterprises eye PostgreSQL escape route from Oracle",
+    "link": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+    "summary": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move",
+    "isoDate": "2026-12-18T11:00:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Lindsay Clark",
+    "tags": [
+      "databases"
+    ],
+    "image": "https://image.theregister.com/?imageId=252273&width=800",
+    "pinned": false
+  },
+  {
+    "id": "792c7357ac9e23ba0d728c8ca2f222f2cac0c933",
+    "title": "The Skeptic Podcast – Episode 095",
+    "link": "https://www.skeptic.org.uk/2026/12/the-skeptic-podcast-episode-095/",
+    "summary": "<p>Featuring articles from Hayley Stevens (May 2025), Abi Kennedy (July 2025), Aaron Rabinowitz (October 2025), and Georgy Kurakin (May 2025).</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/12/the-skeptic-podcast-episode-095/\">The Skeptic Podcast – Episode 095</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
+    "isoDate": "2026-12-18T11:00:00Z",
+    "source": "The Skeptic",
+    "category": "Tech",
+    "author": "The Skeptic Podcast",
+    "tags": [
+      "Podcast"
+    ],
+    "image": "",
+    "pinned": false
+  },
+  {
+    "id": "d0bc4df52a9218e3ca82ae35487d6165b60e418e",
+    "title": "Doulas at the threshold",
+    "link": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+    "summary": "<p><img alt=\"A person in a birthing pool supported by others, showing a close-up of their back and hands in the water.\" src=\"https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&amp;quality=75&amp;format=auto\" /></p><p>The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk</p><p><em>- by Sunni Hart</em></p><p><a href=\"https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness\">Read on Aeon</a></p>",
+    "isoDate": "2026-12-18T11:00:00Z",
+    "source": "Aeon",
+    "category": "Long Reads",
+    "author": "Sunni Hart",
+    "tags": [],
+    "image": "",
+    "pinned": false
+  },
+  {
+    "id": "12df239d038e2da100f65dd4646b20bdeb6c9d73",
+    "title": "When changing a Windows network setting could set your laptop on fire",
+    "link": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+    "summary": "One developer needed ten computers to fix a bug with a hardware body count",
+    "isoDate": "2026-12-18T10:15:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "offbeat"
+    ],
+    "image": "https://image.theregister.com/?imageId=5317296&width=800",
+    "pinned": false
+  },
+  {
+    "id": "282ddf9669e928625e142d5af52b59695876671b",
+    "title": "The loophole that won’t die – how German law continues to favour wellness practitioners",
+    "link": "https://www.skeptic.org.uk/2026/12/the-loophole-that-wont-die-how-german-law-continues-to-favour-wellness-practitioners/",
+    "summary": "<p>In Germany, regulation of wellness practioners is notoriously lax, leaving vulnerable cancer patients to be victims of pseudoscience.</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/12/the-loophole-that-wont-die-how-german-law-continues-to-favour-wellness-practitioners/\">The loophole that won’t die – how German law continues to favour wellness practitioners</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
+    "isoDate": "2026-12-18T10:00:00Z",
+    "source": "The Skeptic",
+    "category": "Tech",
+    "author": "Marcelo Kuna",
+    "tags": [
+      "Alternative Medicine",
+      "Cancer cures",
+      "Naturopathy",
+      "Wellness"
+    ],
+    "image": "",
+    "pinned": false
+  },
+  {
+    "id": "0edb06220525942d430392b70970144e9424ef3d",
+    "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+    "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+    "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+    "isoDate": "2026-12-18T09:30:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Connor Jones",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=249585&width=800",
+    "pinned": false
+  },
+  {
+    "id": "4d43a7d3d60375675759128e09bf86e848b0a912",
+    "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
+    "link": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
+    "summary": "Support chap missed team drinks and made sure the client got a dose of humbug",
+    "isoDate": "2026-12-18T08:30:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Simon Sharwood",
+    "tags": [
+      "networks"
+    ],
+    "image": "https://image.theregister.com/?imageId=263027&width=800",
+    "pinned": false
+  },
+  {
+    "id": "00d2cc132d7ec24f7598ffb8f8ab11809c0c97c9",
+    "title": "Three critical VMware vulns allow attackers to execute code on the host",
+    "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+    "summary": "One’s a VM escape made possibly by a virtual SVGA device",
+    "isoDate": "2026-12-18T06:11:16Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Simon Sharwood",
+    "tags": [
+      "virtualization"
+    ],
+    "image": "https://image.theregister.com/?imageId=5305212&width=800",
+    "pinned": false
+  },
+  {
+    "id": "551f0cbf1b113bc03dd9623f09cf5e644ab439f9",
+    "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+    "link": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+    "summary": "No wonder revenue grew 366 percent and margins were vast",
+    "isoDate": "2026-12-18T05:24:13Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Simon Sharwood",
+    "tags": [
+      "systems"
+    ],
+    "image": "https://image.theregister.com/?imageId=4093671&width=800",
+    "pinned": false
+  },
+  {
     "id": "f92903bcd2207b4ca7ee8883d945cc8a2794f5fc",
     "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
     "link": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
@@ -1089,21 +1225,6 @@
     "pinned": false
   },
   {
-    "id": "0abd2288d787e172c3026dcdffea5d26eddb25ea",
-    "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-    "summary": "Meet 'dynamic weird machine programming'",
-    "isoDate": "2026-12-16T00:27:41Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Thomas Claburn",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5316884&width=800",
-    "pinned": false
-  },
-  {
     "id": "f5fbc537c9009b04c11197d02efa305f30fb433c",
     "title": "Everything New with Grok in Tesla's Holiday Update: New Voices, No Wake Word on Intel, Premium Connectivity Not Required",
     "link": "https://www.notateslaapp.com/news/5208/everything-new-with-grok-in-teslas-holiday-update-more-voices-works-without-premium-connectivity-more",
@@ -1150,36 +1271,6 @@
     "pinned": false
   },
   {
-    "id": "803a3ef1aab7b3327c901a13b323f6ff46b5f95c",
-    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-    "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-    "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-    "isoDate": "2026-12-15T22:21:04Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Jessica Lyons",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5263225&width=800",
-    "pinned": false
-  },
-  {
-    "id": "a9145b123de6c7308ee9bbf0e096d37ba7b7a855",
-    "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-    "link": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-    "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
-    "isoDate": "2026-12-15T21:58:23Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=233597&width=800",
-    "pinned": false
-  },
-  {
     "id": "d5e91917cecf98dd64afbd08133bc8dd9ea70e5a",
     "title": "Musk: Tesla FSD Approval in the U.K. ‘Probably’ Coming by March 2027",
     "link": "https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027",
@@ -1193,21 +1284,6 @@
     "pinned": false
   },
   {
-    "id": "42b72d9d60753c37488c9abb84221f051887fe05",
-    "title": "I spy with my little AI",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
-    "summary": "Bots are faster and cheaper than private investigators",
-    "isoDate": "2026-12-15T21:08:31Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Thomas Claburn",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5316842&width=800",
-    "pinned": false
-  },
-  {
     "id": "ad827f8cad786a1a1f85266046e12404f322a41f",
     "title": "Tesla Brings Halloween Mode and Tron Mode to FSD V15's Reality View",
     "link": "https://www.notateslaapp.com/news/5205/tesla-brings-halloween-mode-and-tron-mode-to-fsd-v15s-reality-view",
@@ -1218,21 +1294,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-halloween-mode-fsd-v15-1-1.webp/51aaff34e4e1a6ef1855dc7cdd5a9e5b/tesla-reality-view-halloween-mode-fsd-v15-1-1.jpg",
-    "pinned": false
-  },
-  {
-    "id": "0b9df5d6f580067383add4461cbbafc1f74573c3",
-    "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-    "link": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-    "summary": "Crims put victim discovery on autopilot",
-    "isoDate": "2026-12-15T19:44:59Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Jessica Lyons",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5316835&width=800",
     "pinned": false
   },
   {
@@ -1251,21 +1312,6 @@
       "USDA"
     ],
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae-500x372.png",
-    "pinned": false
-  },
-  {
-    "id": "581ba0cf82fdaf76c4387f395186b33ddb93649c",
-    "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-    "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
-    "isoDate": "2026-12-15T18:38:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Lindsay Clark",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5225140&width=800",
     "pinned": false
   },
   {
@@ -1608,49 +1654,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/model-s-model-x-driver-display-intrument-cluster.webp/54398c8faa66d155920381b653a5e297/model-s-model-x-driver-display-intrument-cluster.jpg",
-    "pinned": false
-  },
-  {
-    "id": "7f321a388bbcf6fe1424f890865daa67256938ee",
-    "title": "The Skeptic Podcast – Episode 094",
-    "link": "https://www.skeptic.org.uk/2026/12/the-skeptic-podcast-episode-094/",
-    "summary": "<p>Featuring articles from Edzard Ernst (September 2021), Claire Klingenberg (June 2025), Ara Eagan (October 2020), and Nick Garratt (October 2025).</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/12/the-skeptic-podcast-episode-094/\">The Skeptic Podcast – Episode 094</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
-    "isoDate": "2026-12-11T11:00:00Z",
-    "source": "The Skeptic",
-    "category": "Tech",
-    "author": "The Skeptic Podcast",
-    "tags": [
-      "Podcast"
-    ],
-    "image": "",
-    "pinned": false
-  },
-  {
-    "id": "e5dac4b4819b8d6e620bc1b7b1953a3b29f6646c",
-    "title": "The vindication of Ernst Mach?",
-    "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-    "summary": "<p><img alt=\"Silhouetted figures in front of a sunlit water fountain spray outdoors. Photo features leafy branches in the foreground.\" src=\"https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&amp;quality=75&amp;format=auto\" /></p><p>Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled</p><p><em>- by Katharine Mullen</em></p><p><a href=\"https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us\">Read on Aeon</a></p>",
-    "isoDate": "2026-12-11T11:00:00Z",
-    "source": "Aeon",
-    "category": "Long Reads",
-    "author": "Katharine Mullen",
-    "tags": [],
-    "image": "",
-    "pinned": false
-  },
-  {
-    "id": "637f754627a0eef79762ea75086fbb3bd4aeb9be",
-    "title": "The Grievance Studies hoax papers were almost certainly not what you think they were",
-    "link": "https://www.skeptic.org.uk/2026/12/the-grievance-studies-hoax-papers-were-almost-certainly-not-what-you-think-they-were/",
-    "summary": "<p>The so-called \"Grievance Studies\" hoax papers were claimed to discredit entire fields of study – unless you bothered to actually read them.</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/12/the-grievance-studies-hoax-papers-were-almost-certainly-not-what-you-think-they-were/\">The Grievance Studies hoax papers were almost certainly not what you think they were</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
-    "isoDate": "2026-12-11T10:00:00Z",
-    "source": "The Skeptic",
-    "category": "Tech",
-    "author": "Michael Marshall",
-    "tags": [
-      "Society"
-    ],
-    "image": "",
     "pinned": false
   }
 ]
