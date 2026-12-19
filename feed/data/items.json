@@ -1,5 +1,68 @@
 [
   {
+    "id": "6a4469b64a5fb1361cc82af1c1dab5d571023018",
+    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+    "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+    "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+    "isoDate": "2026-12-18T23:23:02Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Jacek Krywko",
+    "tags": [
+      "Science",
+      "carbon capture",
+      "chemistry",
+      "green",
+      "green chemistry",
+      "materials science",
+      "plastics",
+      "polymers",
+      "recyclable plastics"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "c4eafe5620a7d392a77ec34931643b3557c01238",
+    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+    "isoDate": "2026-12-18T22:55:08Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Scharon Harding",
+    "tags": [
+      "Biz & IT",
+      "cloud",
+      "cloud storage",
+      "data center",
+      "PBS"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "153fb1ae792cb662b3694a1150389747410395c2",
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+    "isoDate": "2026-12-18T21:59:31Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Cyrus Farivar",
+    "tags": [
+      "AI",
+      "Google",
+      "Policy",
+      "gemini",
+      "google",
+      "lawsuit",
+      "legal"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-500x500.jpg",
+    "pinned": false
+  },
+  {
     "id": "1292f17b6fc78a65a8a916fbe53e948c5efa2503",
     "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
     "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
@@ -100,21 +163,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-1-3-santa-mode-snow-on-roads.png/38ced2592191c0e2842917a567f986fd/fsd-v15-1-3-santa-mode-snow-on-roads.jpg",
-    "pinned": false
-  },
-  {
-    "id": "f134227ad177a75e6b0cf6afac3189035f9aa1c2",
-    "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-    "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-    "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-    "isoDate": "2026-12-18T18:06:04Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=229535&width=800",
     "pinned": false
   },
   {
@@ -232,21 +280,6 @@
     "pinned": false
   },
   {
-    "id": "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
-    "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-    "summary": "The EFF wants to know",
-    "isoDate": "2026-12-18T16:55:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=258252&width=800",
-    "pinned": false
-  },
-  {
     "id": "a733323c217d5fddfaa41115c585facace96f833",
     "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
     "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
@@ -263,21 +296,6 @@
       "google"
     ],
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "5f6db9d9d9eea96df3bd1b66a5df358d4c23b0fa",
-    "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-    "link": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-    "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
-    "isoDate": "2026-12-18T16:23:46Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Carly Page",
-    "tags": [
-      "science"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317783&width=800",
     "pinned": false
   },
   {
@@ -302,51 +320,6 @@
     "pinned": false
   },
   {
-    "id": "73562f1d93a25fb8095f586925234776d18ae591",
-    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-    "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-    "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-    "isoDate": "2026-12-18T14:27:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Carly Page",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5265729&width=800",
-    "pinned": false
-  },
-  {
-    "id": "b3e5881185747af166f040c42ffa980ac4d52099",
-    "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
-    "link": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-    "summary": "Not much Christmas cheer for staff at chipmaker's datacenter business",
-    "isoDate": "2026-12-18T13:29:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Carly Page",
-    "tags": [
-      "systems"
-    ],
-    "image": "https://image.theregister.com/?imageId=227772&width=800",
-    "pinned": false
-  },
-  {
-    "id": "634de95b31ff8e108f7a750ce3f1fd328ba932b0",
-    "title": "'Techflation' will swallow much of next year's IT budget increases",
-    "link": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-    "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
-    "isoDate": "2026-12-18T12:29:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "on-prem"
-    ],
-    "image": "https://image.theregister.com/?imageId=5242833&width=800",
-    "pinned": false
-  },
-  {
     "id": "41ba6ab6a94e8e29811531d722140d812aca2ea9",
     "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
     "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
@@ -361,36 +334,6 @@
       "space"
     ],
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "3ddfa12122c340c8153f9d371e42b0fc35c48a02",
-    "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-    "link": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-    "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
-    "isoDate": "2026-12-18T11:45:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=246570&width=800",
-    "pinned": false
-  },
-  {
-    "id": "e158046cd02888e2fbf8a58361b12b363bd803d0",
-    "title": "Enterprises eye PostgreSQL escape route from Oracle",
-    "link": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
-    "summary": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move",
-    "isoDate": "2026-12-18T11:00:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Lindsay Clark",
-    "tags": [
-      "databases"
-    ],
-    "image": "https://image.theregister.com/?imageId=252273&width=800",
     "pinned": false
   },
   {
@@ -422,21 +365,6 @@
     "pinned": false
   },
   {
-    "id": "12df239d038e2da100f65dd4646b20bdeb6c9d73",
-    "title": "When changing a Windows network setting could set your laptop on fire",
-    "link": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
-    "summary": "One developer needed ten computers to fix a bug with a hardware body count",
-    "isoDate": "2026-12-18T10:15:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317296&width=800",
-    "pinned": false
-  },
-  {
     "id": "282ddf9669e928625e142d5af52b59695876671b",
     "title": "The loophole that won’t die – how German law continues to favour wellness practitioners",
     "link": "https://www.skeptic.org.uk/2026/12/the-loophole-that-wont-die-how-german-law-continues-to-favour-wellness-practitioners/",
@@ -452,141 +380,6 @@
       "Wellness"
     ],
     "image": "",
-    "pinned": false
-  },
-  {
-    "id": "0edb06220525942d430392b70970144e9424ef3d",
-    "title": "Blue Badge holders' personal details exposed in parking supplier breach",
-    "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-    "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
-    "isoDate": "2026-12-18T09:30:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=249585&width=800",
-    "pinned": false
-  },
-  {
-    "id": "4d43a7d3d60375675759128e09bf86e848b0a912",
-    "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
-    "link": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
-    "summary": "Support chap missed team drinks and made sure the client got a dose of humbug",
-    "isoDate": "2026-12-18T08:30:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "networks"
-    ],
-    "image": "https://image.theregister.com/?imageId=263027&width=800",
-    "pinned": false
-  },
-  {
-    "id": "00d2cc132d7ec24f7598ffb8f8ab11809c0c97c9",
-    "title": "Three critical VMware vulns allow attackers to execute code on the host",
-    "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-    "summary": "One’s a VM escape made possible by a virtual SVGA device",
-    "isoDate": "2026-12-18T06:11:16Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "virtualization"
-    ],
-    "image": "https://image.theregister.com/?imageId=5305212&width=800",
-    "pinned": false
-  },
-  {
-    "id": "551f0cbf1b113bc03dd9623f09cf5e644ab439f9",
-    "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
-    "link": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
-    "summary": "No wonder revenue grew 366 percent and margins were vast",
-    "isoDate": "2026-12-18T05:24:13Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "systems"
-    ],
-    "image": "https://image.theregister.com/?imageId=4093671&width=800",
-    "pinned": false
-  },
-  {
-    "id": "f92903bcd2207b4ca7ee8883d945cc8a2794f5fc",
-    "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
-    "link": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
-    "summary": "Also helpfully close to ‘world’s busiest’ re-entry range",
-    "isoDate": "2026-12-18T00:34:06Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=5243156&width=800",
-    "pinned": false
-  },
-  {
-    "id": "d9e082c3a7479d1456ebffb7e172be8aa84f4c4d",
-    "title": "Bing Wallpaper caught interfering with Chrome default search dialog",
-    "link": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
-    "summary": "Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user preferences",
-    "isoDate": "2026-12-18T00:30:30Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Thomas Claburn",
-    "tags": [
-      "personal tech"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317562&width=800",
-    "pinned": false
-  },
-  {
-    "id": "e5b5ba882dacf750ab7a022eb0c2c2967e4f10f0",
-    "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-    "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-    "summary": "CVE-2026-131524 allows attackers to get root and run rampant",
-    "isoDate": "2026-12-17T23:32:20Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "patches"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317553&width=800",
-    "pinned": false
-  },
-  {
-    "id": "1841d98a15da8fdf6d78ceb95415db0e95487cb5",
-    "title": "Inception joins the ARTEX hacking party",
-    "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
-    "summary": "Unit 42 spotted the extortionists using the AI framework to target orgs",
-    "isoDate": "2026-12-17T22:28:50Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Jessica Lyons",
-    "tags": [
-      "cyber-crime"
-    ],
-    "image": "https://image.theregister.com/?imageId=226936&width=800",
-    "pinned": false
-  },
-  {
-    "id": "70b76dc05735757c9aef9a046d0c3262a4587299",
-    "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
-    "link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
-    "summary": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
-    "isoDate": "2026-12-17T22:02:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Jessica Lyons",
-    "tags": [
-      "research"
-    ],
-    "image": "https://image.theregister.com/?imageId=249321&width=800",
     "pinned": false
   },
   {
@@ -625,36 +418,6 @@
     "pinned": false
   },
   {
-    "id": "cf5b9fac024d8cc82f4cb45d121a4233a6f31251",
-    "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
-    "link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
-    "summary": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
-    "isoDate": "2026-12-17T21:06:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5220288&width=800",
-    "pinned": false
-  },
-  {
-    "id": "b3545a53db9ec082cf1f86f2682b87516f4b624b",
-    "title": "Pirated book search index Anna's Archive sunk after 'enforcement action'",
-    "link": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
-    "summary": "Internet pirates lose access to servers and most donations - but leave a treasure map for their successors, matey",
-    "isoDate": "2026-12-17T21:04:24Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=231226&width=800",
-    "pinned": false
-  },
-  {
     "id": "1d68d58916728c84f5262c11f3460511b9aefb60",
     "title": "Celebrate the holidays with this nanoscale Christmas tree",
     "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
@@ -673,36 +436,6 @@
       "scanning tunneling microscope"
     ],
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "5647344ed0c6eaa75262b64222f5cd63d5402492",
-    "title": "Imagine a social network without the surveillance",
-    "link": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
-    "summary": "Nodle deploys Mutual Contact Discovery protocol to bring contacts together in private",
-    "isoDate": "2026-12-17T20:32:23Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Thomas Claburn",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317498&width=800",
-    "pinned": false
-  },
-  {
-    "id": "f3c2a67acbaa488a47afafe02a0362d6da4819c0",
-    "title": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
-    "link": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
-    "summary": "Let them eat CUDA",
-    "isoDate": "2026-12-17T19:49:13Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Tobias Mann",
-    "tags": [
-      "public sector"
-    ],
-    "image": "https://image.theregister.com/?imageId=5309895&width=800",
     "pinned": false
   },
   {
@@ -746,21 +479,6 @@
     "pinned": false
   },
   {
-    "id": "5a1e915607e2645796f2bd539e5f55b34740f1f2",
-    "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
-    "link": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
-    "summary": "PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C., area",
-    "isoDate": "2026-12-17T18:09:41Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "on-prem"
-    ],
-    "image": "https://image.theregister.com/?imageId=5275246&width=800",
-    "pinned": false
-  },
-  {
     "id": "7a25612a7deb096d30d08063266a31ca9250d9fd",
     "title": "Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027",
     "link": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
@@ -771,42 +489,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/optimus-charging-cybercab-supercharger-render-watermarked.webp/effe3d3faea78b6ec25c80b4c2a32a19/optimus-charging-cybercab-supercharger-render-watermarked.jpg",
-    "pinned": false
-  },
-  {
-    "id": "1c140b42597064d4b74f85230080e1b18f79772d",
-    "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-    "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-    "summary": "Is it worth putting some extra power into a standard commuter bike package?",
-    "isoDate": "2026-12-17T17:57:09Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "John Timmer",
-    "tags": [
-      "Reviews",
-      "Tech",
-      "Bosch",
-      "class 3",
-      "commute bike",
-      "e-bike",
-      "gazelle"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-500x500.jpeg",
-    "pinned": false
-  },
-  {
-    "id": "12db48c0a3aae75ad2a5262d25a5c5a7c197b16a",
-    "title": "Oracle squashes critical database bug that's been lurking since 2002",
-    "link": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-    "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
-    "isoDate": "2026-12-17T17:35:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Carly Page",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=228993&width=800",
     "pinned": false
   },
   {
@@ -823,60 +505,6 @@
     "pinned": false
   },
   {
-    "id": "fb095e7777a609f1cca507989ed959307a71e5f2",
-    "title": "Caution: That typeface could be hazardous to your driving",
-    "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-    "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-    "isoDate": "2026-12-17T17:03:13Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Jonathan M. Gitlin",
-    "tags": [
-      "Cars",
-      "distracted driving",
-      "typography"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "679925a0c295c4fe4d6e098ebdce8c13c0f6772a",
-    "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-    "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-    "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-    "isoDate": "2026-12-17T16:51:38Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Ashley Belanger",
-    "tags": [
-      "Policy",
-      "AI infrastructure",
-      "Cargo theft",
-      "chip diversion",
-      "chip smuggling",
-      "data center",
-      "NVIDIA",
-      "nvidia chips"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft-500x500-1797524074.jpeg",
-    "pinned": false
-  },
-  {
-    "id": "4ec22ec58a04b69786e2eb637fa1a08a2ecd7fcb",
-    "title": "OVHcloud workers turn up the heat over sweltering datacenters",
-    "link": "https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365",
-    "summary": "Union seeks €200 monthly pay rise and €1,000 heatwave bonus as strike spreads across French sites",
-    "isoDate": "2026-12-17T16:33:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "off-prem"
-    ],
-    "image": "https://image.theregister.com/?imageId=246835&width=800",
-    "pinned": false
-  },
-  {
     "id": "d3c32af967156826dfd87fcf29d401c71ef44bd1",
     "title": "Tesla’s TIDAL App Now Downloads Lossless Music Without Wi-Fi",
     "link": "https://www.notateslaapp.com/news/5212/teslas-tidal-app-now-downloads-lossless-music-without-wi-fi",
@@ -887,21 +515,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-tidal-app-downloads.webp/f0e7c740d6523131552b45f3184cabdf/tesla-tidal-app-downloads.jpg",
-    "pinned": false
-  },
-  {
-    "id": "df60d944f6c081d30126507dcc3d3382065407a7",
-    "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-    "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-    "summary": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
-    "isoDate": "2026-12-17T15:34:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Carly Page",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317293&width=800",
     "pinned": false
   },
   {
@@ -918,21 +531,6 @@
     "pinned": false
   },
   {
-    "id": "b0e69f87d5662700da826b3f9cf4ba295f471d43",
-    "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
-    "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
-    "summary": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
-    "isoDate": "2026-12-17T14:20:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "saas"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317300&width=800",
-    "pinned": false
-  },
-  {
     "id": "d48c2ff5313b75b4006d633bbe44718345c1c6d3",
     "title": "Tesla Applies for Driverless Robotaxi Testing Permit in California",
     "link": "https://www.notateslaapp.com/news/5210/tesla-applies-for-driverless-robotaxi-testing-permit-in-california",
@@ -943,66 +541,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab_73.webp/fc1fcfeff62bbd7db239b968fb045043/cybercab_73.jpg",
-    "pinned": false
-  },
-  {
-    "id": "68c4363ec078ce284d8eb46bf9395ce7851718e5",
-    "title": "Google coughs up $1B payout after switching Gemini on for kids",
-    "link": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
-    "summary": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option",
-    "isoDate": "2026-12-17T13:14:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "legal"
-    ],
-    "image": "https://image.theregister.com/?imageId=248218&width=800",
-    "pinned": false
-  },
-  {
-    "id": "8ddd4bedfa18bb2b157f73af6174816edadfeeaa",
-    "title": "MySQL database dump left online for anyone to download",
-    "link": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
-    "summary": "Don't put your .sql backups in the public web root",
-    "isoDate": "2026-12-17T12:27:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Avram Piltch",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317152&width=800",
-    "pinned": false
-  },
-  {
-    "id": "a4cbce35b16860cf6eacb994d97e0089a30cd452",
-    "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-    "link": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
-    "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-    "isoDate": "2026-12-17T11:43:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Carly Page",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317262&width=800",
-    "pinned": false
-  },
-  {
-    "id": "b7bbfc503a0a7c7fbfa5791f1a86cebd8f4c2acb",
-    "title": "UK plans £150 BBC fee – even for households that don't watch",
-    "link": "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241",
-    "summary": "Proposed media license would replace TV charge from 2028, with £100 tier subject to consultation",
-    "isoDate": "2026-12-17T11:13:54Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=261547&width=800",
     "pinned": false
   },
   {
@@ -1032,36 +570,6 @@
     "pinned": false
   },
   {
-    "id": "37b4a0d85572387b4fce019e7178eadd8a1a6e3c",
-    "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
-    "link": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
-    "summary": "Must have been a lot of red faces in Redmond...",
-    "isoDate": "2026-12-17T10:15:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=247653&width=800",
-    "pinned": false
-  },
-  {
-    "id": "f3a2d2021289b864d0dbf4b44dfc9e2f162eaa81",
-    "title": "Kids' card details caught up in HyperJar payment processor breach",
-    "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
-    "summary": "Prepaid provider won't name affected partner or say how many customers were exposed",
-    "isoDate": "2026-12-17T09:30:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317056&width=800",
-    "pinned": false
-  },
-  {
     "id": "709ba5576cda11d0b7be2619fb3a7323b086298a",
     "title": "Musk: Tesla to Make FSD Trials Start on the Latest Version",
     "link": "https://www.notateslaapp.com/news/5209/musk-tesla-to-make-fsd-trials-start-on-the-latest-version",
@@ -1075,111 +583,6 @@
     "pinned": false
   },
   {
-    "id": "09d7dbc549866d222a11a7efbb32a89ab57e6f30",
-    "title": "Redis recovering after attackers creamed creds, boosted backups",
-    "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-    "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
-    "isoDate": "2026-12-17T03:56:04Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=1624827&width=800",
-    "pinned": false
-  },
-  {
-    "id": "f6dabda64937bafa6695a027f79759209a62b1b6",
-    "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-    "link": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
-    "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
-    "isoDate": "2026-12-17T00:29:16Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "virtualization"
-    ],
-    "image": "https://image.theregister.com/?imageId=261466&width=800",
-    "pinned": false
-  },
-  {
-    "id": "732feeeb3295e39908c18c3146a8485b094e4842",
-    "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-    "link": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-    "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
-    "isoDate": "2026-12-16T22:06:52Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "legal"
-    ],
-    "image": "https://image.theregister.com/?imageId=5314884&width=800",
-    "pinned": false
-  },
-  {
-    "id": "48acfc70cd95e0c48a6ccb7af9e068f12dc5bc33",
-    "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
-    "link": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
-    "summary": "Chipmakers earmark nearly $100B for new fab capacity",
-    "isoDate": "2026-12-16T21:21:28Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Tobias Mann",
-    "tags": [
-      "public sector"
-    ],
-    "image": "https://image.theregister.com/?imageId=4094158&width=800",
-    "pinned": false
-  },
-  {
-    "id": "d5903c4e355e2201e4725543f199dfbc87ef2589",
-    "title": "Undertext promises to record whether work came from humans or bots",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
-    "summary": "Instead of detecting AI, we could document human work",
-    "isoDate": "2026-12-16T21:03:34Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Thomas Claburn",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317160&width=800",
-    "pinned": false
-  },
-  {
-    "id": "41481f36eccc5754d097b783f567d3aceec32b16",
-    "title": "Critical Fortinet authentication bypass flaw under attack",
-    "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
-    "summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
-    "isoDate": "2026-12-16T18:26:52Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Jessica Lyons",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5244089&width=800",
-    "pinned": false
-  },
-  {
-    "id": "d49ba5ac55636730ea158ca757854071bbd43c2a",
-    "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
-    "link": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
-    "summary": "'Sophisticated criminal syndicate' believed to be behind <span class=\"strikethrough\">Grand Theft Auto mission</span> real-life plot to steal tractor-trailer loads of AI hardware",
-    "isoDate": "2026-12-16T18:08:14Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317112&width=800",
-    "pinned": false
-  },
-  {
     "id": "72e839b25d079645f3fa9153b4033f3fcd072ae6",
     "title": "Tesla’s 2026 Holiday Update: Requirements for Each Feature",
     "link": "https://www.notateslaapp.com/news/5203/teslas-2026-holiday-update-feature-by-feature-and-model-by-model",
@@ -1190,96 +593,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rear-and-side-camera-view.webp/b0c63dbacff4a720cfaa6f4b70edef1c/rear-and-side-camera-view.jpg",
-    "pinned": false
-  },
-  {
-    "id": "7967917ea30de7c0521d4ea740f8c46cb3ccff79",
-    "title": "Democrats want AI datacenters to pay for their power habit",
-    "link": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
-    "summary": "Sponsors say levy could raise $440B over a decade to support workers and families",
-    "isoDate": "2026-12-16T16:45:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "on-prem"
-    ],
-    "image": "https://image.theregister.com/?imageId=4094165&width=800",
-    "pinned": false
-  },
-  {
-    "id": "1636ef371526f7ccf399341d77e17d9ad67220f2",
-    "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-    "link": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
-    "summary": "Offering promises to squeeze more than 1,600 tok/s from Meta's Muse Spark Open model by making long-time rivals play nice",
-    "isoDate": "2026-12-16T16:00:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Tobias Mann",
-    "tags": [
-      "systems"
-    ],
-    "image": "https://image.theregister.com/?imageId=233161&width=800",
-    "pinned": false
-  },
-  {
-    "id": "031863304cc9d81102d398fe4e8ae21a83b575d8",
-    "title": "Autonomy for the Europeans: ESA given the go for astro launching",
-    "link": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
-    "summary": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about it",
-    "isoDate": "2026-12-16T14:44:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317005&width=800",
-    "pinned": false
-  },
-  {
-    "id": "a4033fb4e261dbedd3c3779c3b8fb841a16ee62e",
-    "title": "Microsoft extends classic Outlook's life support to at least 2035",
-    "link": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
-    "summary": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'",
-    "isoDate": "2026-12-16T14:00:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "saas"
-    ],
-    "image": "https://image.theregister.com/?imageId=5237731&width=800",
-    "pinned": false
-  },
-  {
-    "id": "7b440cea8cff940ece288b47b3501cde56bdab9b",
-    "title": "NHS board's 5-character password minimum earns it a £103k telling off",
-    "link": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
-    "summary": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector orgs",
-    "isoDate": "2026-12-16T13:15:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "cyber-crime"
-    ],
-    "image": "https://image.theregister.com/?imageId=5314908&width=800",
-    "pinned": false
-  },
-  {
-    "id": "e2904cc88d368fabfa3c8b388ce0668ce1d9220f",
-    "title": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
-    "link": "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
-    "summary": "Ministers cite risks to vital services, while watchdog says other buyers offered a realistic alternative",
-    "isoDate": "2026-12-16T12:33:49Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Dan Robinson",
-    "tags": [
-      "networks"
-    ],
-    "image": "https://image.theregister.com/?imageId=5316007&width=800",
     "pinned": false
   },
   {
@@ -1637,19 +950,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-beta-vis.jpg/5728beaa6064ac1bdd4dde3366beba4a/fsd-beta-vis.jpg",
-    "pinned": false
-  },
-  {
-    "id": "d3606e52848d51070febd0db1e736639e26a8900",
-    "title": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO]",
-    "link": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
-    "summary": "FSD v15 stopped a Tesla on a green arrow as an SUV ran a red light in Dallas, preventing a T-bone crash the driver never saw coming. <a href=\"https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video\">Read More</a>",
-    "isoDate": "2026-12-11T22:17:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-v15-prevents-crash-at-green-light.webp/7dba46f4e6c34c99eb52714178a49a5b/tesla-fsd-v15-prevents-crash-at-green-light.jpg",
     "pinned": false
   }
 ]
