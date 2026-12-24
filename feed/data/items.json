@@ -1,5 +1,158 @@
 [
   {
+    "id": "3d3be45aacca66c9a4a0512691e38b06443f0d61",
+    "title": "Apply mitigations now for this unpatched Windows SMB bug",
+    "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+    "summary": "Publicly disclosed, but no known exploitation - yet",
+    "isoDate": "2026-12-24T16:48:25Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Jessica Lyons",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=5274310&width=800",
+    "pinned": false
+  },
+  {
+    "id": "954120f73ea1ff924988a38b1fc0b600839e860e",
+    "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+    "link": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+    "summary": "Teenage trundlebot likes a nap or two, but still sending home the science",
+    "isoDate": "2026-12-24T15:44:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "science"
+    ],
+    "image": "https://image.theregister.com/?imageId=5318414&width=800",
+    "pinned": false
+  },
+  {
+    "id": "f278851f40e09ed5459ba9123e416247b02af3ab",
+    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+    "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+    "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+    "isoDate": "2026-12-24T15:00:23Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Jacek Krywko",
+    "tags": [
+      "Science",
+      "astronomy",
+      "exoplanets",
+      "planetary science"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg",
+    "pinned": false
+  },
+  {
+    "id": "3515cef081af4312e62f7fa5de1c7be58c30c647",
+    "title": "BSOD calls timeout on basketball machine",
+    "link": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
+    "summary": "No, Microsoft, that's not the net we're talking about",
+    "isoDate": "2026-12-24T14:39:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "offbeat"
+    ],
+    "image": "https://image.theregister.com/?imageId=5318393&width=800",
+    "pinned": false
+  },
+  {
+    "id": "43f16e6a81425dc9ddb76ea9c5bf8280e2a1dae9",
+    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+    "link": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+    "summary": "The carrier didn’t ask for a PIN",
+    "isoDate": "2026-12-24T13:30:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Avram Piltch",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=5318327&width=800",
+    "pinned": false
+  },
+  {
+    "id": "8c55ea5399f552495ae24a4ed925d539939d9f11",
+    "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
+    "link": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
+    "summary": "New Year's Resolution: I will test more stuff before deploying to production",
+    "isoDate": "2026-12-24T13:18:16Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "os platforms"
+    ],
+    "image": "https://image.theregister.com/?imageId=5318396&width=800",
+    "pinned": false
+  },
+  {
+    "id": "141812b25c439a93188310635d5b265c0318abe9",
+    "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+    "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+    "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+    "isoDate": "2026-12-24T13:00:41Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Nick Indge",
+    "tags": [
+      "Features",
+      "Tech",
+      "2026",
+      "grapheneos",
+      "M-Vave",
+      "microsoft",
+      "TRMNL",
+      "XBox"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "5cd66ef63ea7ad9210fe784f1db9ca9e05bdc59d",
+    "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
+    "link": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+    "summary": "Version 11.4 will become the only one to get updates as of January, but Big Red is close to delivering a 100th set of fixes",
+    "isoDate": "2026-12-24T12:39:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Simon Sharwood",
+    "tags": [
+      "os platforms"
+    ],
+    "image": "https://image.theregister.com/?imageId=5316892&width=800",
+    "pinned": false
+  },
+  {
+    "id": "8d51db9254f96579dd978aeb15a9f4f9b20dbffa",
+    "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+    "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+    "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+    "isoDate": "2026-12-24T12:00:10Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Stephen Clark",
+    "tags": [
+      "Features",
+      "Space",
+      "2026",
+      "Commercial space",
+      "launch",
+      "moon",
+      "NASA",
+      "Year in review",
+      "year in space"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-500x500.jpg",
+    "pinned": false
+  },
+  {
     "id": "b5157271ba743409c816c07661e411bfbf80a1e0",
     "title": "The rules of the internet are made by people who show up. You should show up",
     "link": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
@@ -102,7 +255,7 @@
   },
   {
     "id": "639b4894317436fb0e925724123daa0c5d75f7b9",
-    "title": "In Memoriam: Clint Eastwood",
+    "title": "In Memoriam: Our top 12 Clint Eastwood films",
     "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
     "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
     "isoDate": "2026-12-23T23:10:59Z",
@@ -635,45 +788,6 @@
     "pinned": false
   },
   {
-    "id": "fa75b63c93680a7a132659d07d932f7798ce3f9a",
-    "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-    "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-    "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
-    "isoDate": "2026-12-22T19:55:05Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Ashley Belanger",
-    "tags": [
-      "Policy",
-      "BreachForums",
-      "data breach",
-      "hackers",
-      "ShinyHunters"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "544771a39b17af057f31059633fbfb134b0aad57",
-    "title": "Live-action Legend of Zelda gets first trailer",
-    "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-    "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-    "isoDate": "2026-12-22T19:30:18Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Jennifer Ouellette",
-    "tags": [
-      "Culture",
-      "entertainment",
-      "Legend of Zelda film",
-      "Nintendo of America",
-      "Sony Pictures",
-      "Trailers"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-500x500-1797955680.jpg",
-    "pinned": false
-  },
-  {
     "id": "198ac5bae98894d1f35f25bb0c41654f89f51d33",
     "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
     "link": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
@@ -712,29 +826,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/2026/model-s-reality-view-center-screen-hero.webp/ea915f945b6e3772d36ecf4bae49857b/model-s-reality-view-center-screen-hero.jpg",
-    "pinned": false
-  },
-  {
-    "id": "e910a601dff810ae23f32b6deac90b08c5fc944b",
-    "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-    "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-    "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-    "isoDate": "2026-12-22T17:20:26Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Ashley Belanger",
-    "tags": [
-      "AI",
-      "Policy",
-      "AI chips",
-      "chip export controls",
-      "chip smuggling",
-      "Donald Trump",
-      "Jensen Huang",
-      "national security",
-      "NVIDIA"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-500x500.jpg",
     "pinned": false
   },
   {
@@ -1390,36 +1481,6 @@
     "pinned": false
   },
   {
-    "id": "8fd269a1bc6521b66780330423b31a7a003774b6",
-    "title": "Perplexity's new agent collaborates with a medley of models",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-    "summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
-    "isoDate": "2026-12-18T21:24:17Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Thomas Claburn",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317829&width=800",
-    "pinned": false
-  },
-  {
-    "id": "b9857856f712828e03e503a9541acf6447bfe2e7",
-    "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-    "summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
-    "isoDate": "2026-12-18T20:47:01Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Tobias Mann",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317825&width=800",
-    "pinned": false
-  },
-  {
     "id": "84af31dfcab4cbda44ef29196e4e752d5f3511ff",
     "title": "Tesla Improves Santa Mode With Snow in Reality View [VIDEO]",
     "link": "https://www.notateslaapp.com/news/5217/tesla-improves-santa-mode-with-snow-in-reality-view-video",
@@ -1433,21 +1494,6 @@
     "pinned": false
   },
   {
-    "id": "f134227ad177a75e6b0cf6afac3189035f9aa1c2",
-    "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-    "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-    "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-    "isoDate": "2026-12-18T18:06:04Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Connor Jones",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=229535&width=800",
-    "pinned": false
-  },
-  {
     "id": "5c6064a20267738805311c843f1a004a5cd730bc",
     "title": "Tesla Releases FSD V14 Lite in Australia & New Zealand",
     "link": "https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand",
@@ -1458,51 +1504,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v14-lite-rolling-out-in-australia-new-zealand.webp/5e55c4cfdc299089317eb61795b680a0/fsd-v14-lite-rolling-out-in-australia-new-zealand.jpg",
-    "pinned": false
-  },
-  {
-    "id": "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
-    "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-    "summary": "The EFF wants to know",
-    "isoDate": "2026-12-18T16:55:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Brandon Vigliarolo",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=258252&width=800",
-    "pinned": false
-  },
-  {
-    "id": "5f6db9d9d9eea96df3bd1b66a5df358d4c23b0fa",
-    "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-    "link": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-    "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
-    "isoDate": "2026-12-18T16:23:46Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Carly Page",
-    "tags": [
-      "science"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317783&width=800",
-    "pinned": false
-  },
-  {
-    "id": "73562f1d93a25fb8095f586925234776d18ae591",
-    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-    "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-    "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-    "isoDate": "2026-12-18T14:27:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Carly Page",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5265729&width=800",
     "pinned": false
   },
   {
@@ -1562,71 +1563,6 @@
     "author": "",
     "tags": [],
     "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/fsd-supervised-v1513.png/46eba2170f0d229861649f64e5bddf84/fsd-supervised-v1513.jpg",
-    "pinned": false
-  },
-  {
-    "id": "7a25612a7deb096d30d08063266a31ca9250d9fd",
-    "title": "Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027",
-    "link": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
-    "summary": "Musk agreed Optimus robots could be cleaning and charging Cybercabs at Tesla's fleet hubs by end of 2027, as Tesla still charges Robotaxis by hand. <a href=\"https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027\">Read More</a>",
-    "isoDate": "2026-12-17T17:59:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/optimus-charging-cybercab-supercharger-render-watermarked.webp/effe3d3faea78b6ec25c80b4c2a32a19/optimus-charging-cybercab-supercharger-render-watermarked.jpg",
-    "pinned": false
-  },
-  {
-    "id": "4f1587696d790c80eb79cb2a06edea83ce8e76c8",
-    "title": "Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas",
-    "link": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
-    "summary": "Tesla Robotaxis stopped using 45+ mph roads after a Cybercab crash, splitting Austin’s service area. Tesla hasn’t said if it’s temporary. <a href=\"https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas\">Read More</a>",
-    "isoDate": "2026-12-17T17:20:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-round-rock-crash-hero.webp/c425e18c5fdc2879e7ab462e0eec3ea0/tesla-cybercab-round-rock-crash-hero.jpg",
-    "pinned": false
-  },
-  {
-    "id": "d3c32af967156826dfd87fcf29d401c71ef44bd1",
-    "title": "Tesla’s TIDAL App Now Downloads Lossless Music Without Wi-Fi",
-    "link": "https://www.notateslaapp.com/news/5212/teslas-tidal-app-now-downloads-lossless-music-without-wi-fi",
-    "summary": "TIDAL in your Tesla now downloads lossless music over LTE, adding to external USB storage, gapless playback, and more in the 2026 Holiday Update. <a href=\"https://www.notateslaapp.com/news/5212/teslas-tidal-app-now-downloads-lossless-music-without-wi-fi\">Read More</a>",
-    "isoDate": "2026-12-17T15:34:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-tidal-app-downloads.webp/f0e7c740d6523131552b45f3184cabdf/tesla-tidal-app-downloads.jpg",
-    "pinned": false
-  },
-  {
-    "id": "3852ee1758ca751060f3e90b824024c264ba6542",
-    "title": "Tesla's Reality View Is Great for Parking, but It Doesn’t See Everything",
-    "link": "https://www.notateslaapp.com/news/5211/teslas-reality-view-is-great-for-parking-but-it-doesnt-see-everything",
-    "summary": "Tesla’s Reality View can miss objects in blind spots and even hallucinate cars. Here’s why you shouldn’t trust it fully when parking. <a href=\"https://www.notateslaapp.com/news/5211/teslas-reality-view-is-great-for-parking-but-it-doesnt-see-everything\">Read More</a>",
-    "isoDate": "2026-12-17T15:06:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-28.webp/fa7639e4ba2166b5b622c8f90485fb0c/tesla-reality-view-28.jpg",
-    "pinned": false
-  },
-  {
-    "id": "d48c2ff5313b75b4006d633bbe44718345c1c6d3",
-    "title": "Tesla Applies for Driverless Robotaxi Testing Permit in California",
-    "link": "https://www.notateslaapp.com/news/5210/tesla-applies-for-driverless-robotaxi-testing-permit-in-california",
-    "summary": "Tesla has applied for a driverless testing permit in California. Here’s what the DMV requires and what’s left before a real Robotaxi launch. <a href=\"https://www.notateslaapp.com/news/5210/tesla-applies-for-driverless-robotaxi-testing-permit-in-california\">Read More</a>",
-    "isoDate": "2026-12-17T14:00:00Z",
-    "source": "Not a Tesla App",
-    "category": "Tech",
-    "author": "",
-    "tags": [],
-    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab_73.webp/fc1fcfeff62bbd7db239b968fb045043/cybercab_73.jpg",
     "pinned": false
   }
 ]
