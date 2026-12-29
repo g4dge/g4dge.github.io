@@ -1,5 +1,35 @@
 [
   {
+    "id": "d9045de90a817e6febcaa18273d11e043815d3d7",
+    "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+    "link": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+    "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies",
+    "isoDate": "2026-12-29T09:28:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Dan Olds",
+    "tags": [
+      "hpc"
+    ],
+    "image": "https://image.theregister.com/?imageId=5312493&width=800",
+    "pinned": false
+  },
+  {
+    "id": "936d8472815b03e9f748e220345421fefda33add",
+    "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+    "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+    "summary": "How many ineligible services fit on the head of a pin?",
+    "isoDate": "2026-12-29T01:28:51Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Corey Quinn",
+    "tags": [
+      "columnists"
+    ],
+    "image": "https://image.theregister.com/?imageId=5318539&width=800",
+    "pinned": false
+  },
+  {
     "id": "ef2cccd12cf34edaf8415fd5a36d62ada679b866",
     "title": "Tesla Engineer: Better FSD Parking Orientation & Other Improvements Are Coming",
     "link": "https://www.notateslaapp.com/news/5270/tesla-engineer-better-fsd-parking-orientation-other-improvements-are-coming",
@@ -1451,51 +1481,6 @@
     "author": "Morten L Kringelbach & Gustavo Deco",
     "tags": [],
     "image": "",
-    "pinned": false
-  },
-  {
-    "id": "528d96885998229829b6d98c81e41e3fa8c17647",
-    "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
-    "summary": "The 'more eyes on the code' idea is amplified with LLMs",
-    "isoDate": "2026-12-22T10:34:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Lindsay Clark",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=240906&width=800",
-    "pinned": false
-  },
-  {
-    "id": "ba5beda3254b6d4a3a6eeaf81eab5be23da305f2",
-    "title": "Zero coal in prod: Nine nines SLA uptime for Santa",
-    "link": "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636",
-    "summary": "The next in our series of festive database solutions for Christmas present delivery",
-    "isoDate": "2026-12-22T09:30:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Luigi Nardi",
-    "tags": [
-      "databases"
-    ],
-    "image": "https://image.theregister.com/?imageId=250810&width=800",
-    "pinned": false
-  },
-  {
-    "id": "939dcb0d6d888a8589a09f7d726c0a53dee61003",
-    "title": "The missing middle of AI infrastructure",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
-    "summary": "<span class=\"font-weight-bold m-font-weight-bold\">PARTNER CONTENT:</span> Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
-    "isoDate": "2026-12-22T09:00:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "xFusion",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317765&width=800",
     "pinned": false
   }
 ]
