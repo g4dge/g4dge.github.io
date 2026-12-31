@@ -1,5 +1,35 @@
 [
   {
+    "id": "aba4e7701934fd8a3673ace62e46038e2d86c21e",
+    "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+    "link": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+    "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
+    "isoDate": "2026-12-31T09:15:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Paul Kunert",
+    "tags": [
+      "paas and iaas"
+    ],
+    "image": "https://image.theregister.com/?imageId=5316470&width=800",
+    "pinned": false
+  },
+  {
+    "id": "a802799fec9ab9625c9ed5e5387502840c06c6ae",
+    "title": "Phishers created fake video conference to fool CEO into giving up his password",
+    "link": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+    "summary": "Be wary when someone asks you to download an update over Telegram",
+    "isoDate": "2026-12-31T08:30:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Avram Piltch",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=5318648&width=800",
+    "pinned": false
+  },
+  {
     "id": "9f3d4c29b649a45cdb43c7b8013ee144535befa4",
     "title": "Tesla FSD Hits Speed Bump in Austria Despite EU Approval",
     "link": "https://www.notateslaapp.com/news/5279/tesla-fsd-hits-speed-bump-in-austria-despite-eu-approval",
@@ -1295,51 +1325,6 @@
       "Religion"
     ],
     "image": "",
-    "pinned": false
-  },
-  {
-    "id": "5e82e3b48ae690d2f4269419969ef5a774dcdc7c",
-    "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
-    "link": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
-    "summary": "The next in our series of festive database solutions for Christmas present delivery",
-    "isoDate": "2026-12-24T10:28:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Alastair Turner",
-    "tags": [
-      "databases"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317688&width=800",
-    "pinned": false
-  },
-  {
-    "id": "b897df1a47d4fbf7c76f669b921db643c940c114",
-    "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
-    "link": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
-    "summary": "Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?",
-    "isoDate": "2026-12-24T10:03:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Thomas Claburn",
-    "tags": [
-      "ai and ml"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317857&width=800",
-    "pinned": false
-  },
-  {
-    "id": "0052d10a6a37b7d226fcdf3e8310c67027f18972",
-    "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
-    "link": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
-    "summary": "Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main course",
-    "isoDate": "2026-12-24T09:30:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Paul Kunert",
-    "tags": [
-      "virtualization"
-    ],
-    "image": "https://image.theregister.com/?imageId=5317370&width=800",
     "pinned": false
   }
 ]
