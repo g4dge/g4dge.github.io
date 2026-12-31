@@ -1,5 +1,160 @@
 [
   {
+    "id": "a38234f0a9359eb11298dae9c5cf2b3b81062e24",
+    "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+    "link": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+    "summary": "Sorry, security teams: You've got a lot of work to do",
+    "isoDate": "2026-12-31T17:17:01Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Brandon Vigliarolo",
+    "tags": [
+      "security"
+    ],
+    "image": "https://image.theregister.com/?imageId=228607&width=800",
+    "pinned": false
+  },
+  {
+    "id": "f11175fad1bcbbb9e045be36f690b9784f6617a7",
+    "title": "ManxOS steps onto the stage to honor the Isle of Man",
+    "link": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+    "summary": "Whole new digital sovereignty-focused remix of Kubuntu with added AI",
+    "isoDate": "2026-12-31T16:30:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Liam Proven",
+    "tags": [
+      "os platforms"
+    ],
+    "image": "https://image.theregister.com/?imageId=5318761&width=800",
+    "pinned": false
+  },
+  {
+    "id": "8cf1631425061b673e9f18ab1ee8ac007e407385",
+    "title": "Ladybird browser flies onto Windows",
+    "link": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+    "summary": "Indie browser hits alpha status and is an alternative to the status quo",
+    "isoDate": "2026-12-31T14:09:47Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "software"
+    ],
+    "image": "https://image.theregister.com/?imageId=5318735&width=800",
+    "pinned": false
+  },
+  {
+    "id": "305295a6e1804cabb239ef52eaaec3b3c7142646",
+    "title": "Pushing 50, Voyager 1 returns to science operations",
+    "link": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
+    "summary": "Veteran probes get ready for a half century since launch",
+    "isoDate": "2026-12-31T14:02:31Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "science"
+    ],
+    "image": "https://image.theregister.com/?imageId=249462&width=800",
+    "pinned": false
+  },
+  {
+    "id": "54a711d0fc4c4ab26636f53c23c3681ed5a0e7d0",
+    "title": "Tesla Q4 2026 Deliveries: What to Expect on Jan. 2",
+    "link": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
+    "summary": "Tesla reports Q4 2026 deliveries Jan. 2. Analysts expect 481,871 vehicles and 16.8 GWh of storage, just short of the annual record. <a href=\"https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2\">Read More</a>",
+    "isoDate": "2026-12-31T14:00:00Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/containers/article_images/multiple-models/group_66.jpg/7620b55782eff45301d6a20b7e036258/group_66.jpg",
+    "pinned": false
+  },
+  {
+    "id": "d75a4f037bfc3bf65462d84053a1d202536a329d",
+    "title": "Acorn A3000 finds new life in a modern desktop companion",
+    "link": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
+    "summary": "\"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor.\"",
+    "isoDate": "2026-12-31T13:44:59Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Richard Speed",
+    "tags": [
+      "offbeat"
+    ],
+    "image": "https://image.theregister.com/?imageId=195361&width=800",
+    "pinned": false
+  },
+  {
+    "id": "32b8cd412efef1f7d86626a036f104759bc51df3",
+    "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+    "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+    "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+    "isoDate": "2026-12-31T13:00:55Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Jacek Krywko",
+    "tags": [
+      "Science",
+      "anthropology",
+      "Biology",
+      "bread",
+      "chemistry"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "fa7e1674efc6d5ce426676b54ff86fcd1b2a8916",
+    "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+    "link": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+    "summary": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support",
+    "isoDate": "2026-12-31T12:30:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Joab Jackson",
+    "tags": [
+      "devops"
+    ],
+    "image": "https://image.theregister.com/?imageId=5318662&width=800",
+    "pinned": false
+  },
+  {
+    "id": "a35d7b9d383dc881e08a878aed224041c29b08e7",
+    "title": "The best cars Ars Technica drove in 2026",
+    "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+    "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+    "isoDate": "2026-12-31T12:00:03Z",
+    "source": "Ars Technica",
+    "category": "Tech",
+    "author": "Jonathan M. Gitlin",
+    "tags": [
+      "Cars",
+      "Features",
+      "car review",
+      "First drive"
+    ],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-500x500.jpg",
+    "pinned": false
+  },
+  {
+    "id": "389bc258987f72dd790235de2e91abb9c8a31991",
+    "title": "Microsoft Windows woefully behind the times at keeping time",
+    "link": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+    "summary": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
+    "isoDate": "2026-12-31T11:33:00Z",
+    "source": "The Register",
+    "category": "Tech",
+    "author": "Joab Jackson",
+    "tags": [
+      "offbeat"
+    ],
+    "image": "https://image.theregister.com/?imageId=5313873&width=800",
+    "pinned": false
+  },
+  {
     "id": "aba4e7701934fd8a3673ace62e46038e2d86c21e",
     "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
     "link": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
@@ -27,6 +182,19 @@
       "security"
     ],
     "image": "https://image.theregister.com/?imageId=5318648&width=800",
+    "pinned": false
+  },
+  {
+    "id": "7abe7b908ec2142252b6d9505a94370d5f21b69e",
+    "title": "Tesla FSD v15.2.1 Release Notes (Update 2026.44.25.16)",
+    "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.16/release-notes",
+    "summary": "We take a look at the release notes and what's new in Tesla update 2026.44.25.16. <a href=\"https://www.notateslaapp.com/software-updates/version/2026.44.25.16/release-notes\">Read More</a>",
+    "isoDate": "2026-12-30T23:59:07Z",
+    "source": "Not a Tesla App",
+    "category": "Tech",
+    "author": "",
+    "tags": [],
+    "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/fsd-supervised-v1513.png/46eba2170f0d229861649f64e5bddf84/fsd-supervised-v1513.jpg",
     "pinned": false
   },
   {
@@ -147,9 +315,9 @@
     "pinned": false
   },
   {
-    "id": "c7bf3d2c76f99986717c6da20a392f190b50c9fa",
-    "title": "SpaceX unveils plans to sling satellites at the the Moon",
-    "link": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+    "id": "8b5dde8eb76e1aab89ac388f72b3aee27b0912a9",
+    "title": "SpaceX unveils plans to sling satellites at the Moon",
+    "link": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627",
     "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon",
     "isoDate": "2026-12-30T15:26:56Z",
     "source": "The Register",
@@ -1114,217 +1282,6 @@
       "science documentaries"
     ],
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-500x500-1797969494.jpg",
-    "pinned": false
-  },
-  {
-    "id": "0c94d35af6d56af7810f577abcf6a29d413935dd",
-    "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-    "link": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-    "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years",
-    "isoDate": "2026-12-24T18:28:16Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Tobias Mann",
-    "tags": [
-      "systems"
-    ],
-    "image": "https://image.theregister.com/?imageId=1685686&width=800",
-    "pinned": false
-  },
-  {
-    "id": "3d3be45aacca66c9a4a0512691e38b06443f0d61",
-    "title": "Apply mitigations now for this unpatched Windows SMB bug",
-    "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-    "summary": "Publicly disclosed, but no known exploitation - yet",
-    "isoDate": "2026-12-24T16:48:25Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Jessica Lyons",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5274310&width=800",
-    "pinned": false
-  },
-  {
-    "id": "954120f73ea1ff924988a38b1fc0b600839e860e",
-    "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-    "link": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
-    "summary": "Teenage trundlebot likes a nap or two, but still sending home the science",
-    "isoDate": "2026-12-24T15:44:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "science"
-    ],
-    "image": "https://image.theregister.com/?imageId=5318414&width=800",
-    "pinned": false
-  },
-  {
-    "id": "f278851f40e09ed5459ba9123e416247b02af3ab",
-    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-    "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-    "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-    "isoDate": "2026-12-24T15:00:23Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Jacek Krywko",
-    "tags": [
-      "Science",
-      "astronomy",
-      "exoplanets",
-      "planetary science"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg",
-    "pinned": false
-  },
-  {
-    "id": "3515cef081af4312e62f7fa5de1c7be58c30c647",
-    "title": "BSOD calls timeout on basketball machine",
-    "link": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
-    "summary": "No, Microsoft, that's not the net we're talking about",
-    "isoDate": "2026-12-24T14:39:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "offbeat"
-    ],
-    "image": "https://image.theregister.com/?imageId=5318393&width=800",
-    "pinned": false
-  },
-  {
-    "id": "43f16e6a81425dc9ddb76ea9c5bf8280e2a1dae9",
-    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-    "link": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-    "summary": "The carrier didn’t ask for a PIN",
-    "isoDate": "2026-12-24T13:30:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Avram Piltch",
-    "tags": [
-      "security"
-    ],
-    "image": "https://image.theregister.com/?imageId=5318327&width=800",
-    "pinned": false
-  },
-  {
-    "id": "8c55ea5399f552495ae24a4ed925d539939d9f11",
-    "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
-    "link": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
-    "summary": "New Year's Resolution: I will test more stuff before deploying to production",
-    "isoDate": "2026-12-24T13:18:16Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Richard Speed",
-    "tags": [
-      "os platforms"
-    ],
-    "image": "https://image.theregister.com/?imageId=5318396&width=800",
-    "pinned": false
-  },
-  {
-    "id": "141812b25c439a93188310635d5b265c0318abe9",
-    "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-    "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-    "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-    "isoDate": "2026-12-24T13:00:41Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Nick Indge",
-    "tags": [
-      "Features",
-      "Tech",
-      "2026",
-      "grapheneos",
-      "M-Vave",
-      "microsoft",
-      "TRMNL",
-      "XBox"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "5cd66ef63ea7ad9210fe784f1db9ca9e05bdc59d",
-    "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
-    "link": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
-    "summary": "Version 11.4 will become the only one to get updates as of January, but Big Red is close to delivering a 100th set of fixes",
-    "isoDate": "2026-12-24T12:39:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "os platforms"
-    ],
-    "image": "https://image.theregister.com/?imageId=5316892&width=800",
-    "pinned": false
-  },
-  {
-    "id": "8d51db9254f96579dd978aeb15a9f4f9b20dbffa",
-    "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-    "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-    "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-    "isoDate": "2026-12-24T12:00:10Z",
-    "source": "Ars Technica",
-    "category": "Tech",
-    "author": "Stephen Clark",
-    "tags": [
-      "Features",
-      "Space",
-      "2026",
-      "Commercial space",
-      "launch",
-      "moon",
-      "NASA",
-      "Year in review",
-      "year in space"
-    ],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-500x500.jpg",
-    "pinned": false
-  },
-  {
-    "id": "b5157271ba743409c816c07661e411bfbf80a1e0",
-    "title": "The rules of the internet are made by people who show up. You should show up",
-    "link": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
-    "summary": "The governance community is welcoming, engaging, and wants your help",
-    "isoDate": "2026-12-24T11:18:00Z",
-    "source": "The Register",
-    "category": "Tech",
-    "author": "Simon Sharwood",
-    "tags": [
-      "networks"
-    ],
-    "image": "https://image.theregister.com/?imageId=252933&width=800",
-    "pinned": false
-  },
-  {
-    "id": "0fec2259806345b0c75529b13897868016fe8fc6",
-    "title": "What is a non-foolish risk?",
-    "link": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
-    "summary": "<p><img alt=\"Illustration of a person juggling fireworks near a decorated Christmas tree, wearing a green top and red Santa hat.\" src=\"https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&amp;quality=75&amp;format=auto\" /></p><p>Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is</p><p><em>- by Duncan Pritchard</em></p><p><a href=\"https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk\">Read on Aeon</a></p>",
-    "isoDate": "2026-12-24T11:00:00Z",
-    "source": "Aeon",
-    "category": "Long Reads",
-    "author": "Duncan Pritchard",
-    "tags": [],
-    "image": "",
-    "pinned": false
-  },
-  {
-    "id": "5e5a2e7d3c320f81bd330459952cc67dd2f2b50a",
-    "title": "Ho Ho Holy Man? Why Santa technically doesn’t quite count as a god",
-    "link": "https://www.skeptic.org.uk/2026/12/ho-ho-holy-man-why-santa-technically-doesnt-quite-count-as-a-god/",
-    "summary": "<p>Steeped in ritual, with an almost-omniscient knowledge of children's morality and sleeping habits, should Santa be considered a god?</p>\n<p>The post <a href=\"https://www.skeptic.org.uk/2026/12/ho-ho-holy-man-why-santa-technically-doesnt-quite-count-as-a-god/\">Ho Ho Holy Man? Why Santa technically doesn&#8217;t quite count as a god</a> appeared first on <a href=\"https://www.skeptic.org.uk\">The Skeptic</a>.</p>",
-    "isoDate": "2026-12-24T10:56:00Z",
-    "source": "The Skeptic",
-    "category": "Tech",
-    "author": "Kat Ford",
-    "tags": [
-      "Religion"
-    ],
-    "image": "",
     "pinned": false
   }
 ]
