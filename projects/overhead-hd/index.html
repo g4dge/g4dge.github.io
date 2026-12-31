@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Building Overhead HD, a dedicated 7-inch astronomy dashboard: from a Cheap Yellow Display to a stable ESP32-S3 observatory companion.">
+<title>Overhead HD — A window onto the night sky | gsinet.co.uk</title>
+<link rel="icon" href="../../icons/favicon.ico">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f8f6;color:#17221d;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-underline-offset:4px}a:hover{color:#356a50}a:focus-visible{outline:3px solid #356a50;outline-offset:4px}header.site{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:18px 32px;background:#fff;border-bottom:1px solid #e0e5df}.site a{text-decoration:none;font-size:18px;font-weight:500}.site nav{display:flex;gap:18px;flex-wrap:wrap}.site nav [aria-current]{text-decoration:underline}main{max-width:1080px;margin:auto;padding:48px 32px 88px}.back{font-size:15px;color:#546158}.hero{margin:30px 0 48px}.eyebrow{font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#68513c}h1{font-size:clamp(42px,7.5vw,76px);line-height:1.04;letter-spacing:-.055em;margin:10px 0 20px;max-width:900px}h1 span{color:#896140}.lede{font-size:clamp(19px,2.25vw,24px);line-height:1.5;color:#48594c;max-width:790px;margin:0 0 24px}.meta{font-size:14px;color:#546158;margin-bottom:24px}figure{margin:0}img{width:100%;height:auto;display:block;border-radius:12px}figcaption{font-size:14px;color:#546158;margin-top:10px;line-height:1.5}.hero figure img{aspect-ratio:16/9;object-fit:cover;object-position:center}.facts{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #dce3dc;border-radius:14px;background:white;margin:30px 0;overflow:hidden}.facts>div{padding:19px 22px;border-right:1px solid #dce3dc}.facts>div:last-child{border-right:0}.facts strong{display:block;font-size:24px;line-height:1.25;letter-spacing:-.035em;color:#382d23}.facts span{font-size:14px;color:#546158}.contents{border-block:1px solid #dce3dc;padding:14px 0;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px}.story{max-width:780px;margin:0 auto}.story section{margin:56px 0;scroll-margin-top:20px}.story p{font-size:17px;margin:0 0 18px}.story h2{font-size:clamp(29px,4.5vw,42px);letter-spacing:-.045em;line-height:1.12;margin:0 0 18px}.story h3{font-size:23px;letter-spacing:-.025em;line-height:1.25;margin:30px 0 8px}.story li{margin-bottom:9px}.story figure{margin:26px 0}.story table{border-collapse:collapse;width:100%;background:#fff;border:1px solid #dce3dc;font-size:15px}.story th,.story td{padding:13px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #e0e5df}.story th{background:#eeeae3;font-weight:650}.story td:first-child{font-weight:600}.story .note{background:#efe9de;border-left:4px solid #896140;padding:20px 24px;border-radius:0 12px 12px 0;margin:24px 0;color:#332b22}.note p:last-child{margin:0}.timeline{border-left:2px solid #ccbba8;margin:26px 0 30px 10px;padding-left:24px}.timeline h3{position:relative;margin-top:24px}.timeline h3::before{content:"";width:12px;height:12px;background:#896140;border:3px solid #f7f8f6;border-radius:50%;position:absolute;left:-34px;top:7px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}.pair figure{margin:0}.pair img{aspect-ratio:3/4;object-fit:contain;background:#e8e5dd}.links{font-size:15px}.links a{font-weight:600}.footer{padding:20px 32px;border-top:1px solid #e0e5df;color:#546158;font-size:14px}code{font-family:ui-monospace,Consolas,monospace;font-size:.9em} @media(max-width:600px){header.site{padding:16px 20px}.site a{font-size:16px}.site nav{gap:14px}main{padding:32px 20px 60px}.facts{grid-template-columns:1fr}.facts>div{border-right:0;border-bottom:1px solid #dce3dc}.facts>div:last-child{border-bottom:0}.story section{margin:44px 0}.story td,.story th{padding:9px;font-size:13px}.pair{gap:12px}.hero figure img{aspect-ratio:auto}.story p{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="site"><a href="../../">gsinet.co.uk</a><nav aria-label="Main navigation"><a href="mailto:rob@gsinet.co.uk?subject=Web%20Enquiry">email</a><a href="../../feed/">newswipe</a><a href="../" aria-current="page">projects</a><a href="https://g4dge.cloudflareaccess.com/">remote access</a></nav></header>
+<main>
+<a class="back" href="../">← All projects</a>
+<div class="hero">
+<div class="eyebrow">ESP32 · Astronomy · 3D printing</div>
+<h1>Overhead HD<br><span>A window onto the night sky</span></h1>
+<p class="lede">From a tiny air-and-space tracker to a dedicated astronomy display, built as a birthday present for my brother. A deceptively simple idea, an unexpectedly difficult screen, and a lot of lessons about keeping embedded software stable.</p>
+<p class="meta"><time datetime="2026-12-31">31 December 2026</time> · Working prototype · Build report</p>
+<figure><img src="images/preview.webp" alt="Overhead HD in its copper-brown printed enclosure showing the interactive sky preview" fetchpriority="high"><figcaption>The finished prototype. Scrubbing the timeline lets you watch the stars and planets move across the sky before stepping outside.</figcaption></figure>
+<div class="facts"><div><strong>7-inch</strong><span>800 × 480 capacitive touch display</span></div><div><strong>ESP32-S3</strong><span>16 MB flash · 8 MB PSRAM</span></div><div><strong>24 hours</strong><span>Interactive sky preview</span></div></div>
+<nav class="contents" aria-label="Article contents"><a href="#why">Why upgrade?</a><a href="#display">The display battle</a><a href="#features">What it does</a><a href="#inside">How it works</a><a href="#case">The enclosure</a><a href="#next">Handover</a></nav>
+</div>
+<article class="story">
+<section id="why">
+<h2>Why not just use the Cheap Yellow Display?</h2>
+<p>The starting point was <a href="https://github.com/JamesDavid/Overhead">Overhead</a>, a wonderfully ambitious air-and-space dashboard for the inexpensive ESP32 Cheap Yellow Display (CYD). It already had the right idea: a little always-on screen that tells you what is happening above your head, without having to reach for your phone.</p>
+<p>I had a 2.8-inch CYD running the original project. It was an impressive amount of functionality for the money, but I wanted something substantially more readable and a bit more like a proper home display. The CYD's small screen and lack of external PSRAM were real constraints. In testing, getting HTTPS feeds to behave reliably in the available heap was also a challenge. Aircraft data in particular was troublesome.</p>
+<p>For this gift, I was more interested in the night sky than cramming every possible data feed into a small screen. The idea was a device my brother could glance at from across the room, then use at the window or when planning a session with a telescope.</p>
+<table><thead><tr><th scope="col">Original CYD</th><th scope="col">Overhead HD</th></tr></thead><tbody>
+<tr><td>2.8-inch, 320 × 240</td><td>7-inch, 800 × 480 (five times as many pixels)</td></tr>
+<tr><td>ESP32, no PSRAM on my unit</td><td>ESP32-S3, 8 MB octal PSRAM</td></tr>
+<tr><td>Compact, low-cost experiment</td><td>Readable desktop astronomy appliance</td></tr>
+<tr><td>Broad air and space tracking</td><td>Visibility, observing weather and planning</td></tr>
+</tbody></table>
+<p style="margin-top:18px">I settled on the Elecrow CrowPanel Advance 7, specifically the DIS02170A board, revision 1.4. The IPS panel, capacitive touch, larger workspace, Wi-Fi and onboard buzzer made it a good fit. Little did I know just how much work would go into making the display behave.</p>
+</section>
+<section id="display">
+<h2>The display battle</h2>
+<p>Coming from a systems administration background, my instinct was that newer versions of the software stack would be better. Embedded development taught me a rather different lesson. I spent a surprising amount of time wrestling with the environment before I could even get back to the fun part.</p>
+<div class="timeline">
+<h3>1. A moving target</h3>
+<p>The early port used a PlatformIO build and newer ESP-IDF components. Dependency problems included a missing SCons Fortran module, a Modbus configuration assertion, and a flash image tool that rejected a 120 MHz flash-speed setting. The latter was particularly instructive: PSRAM speed and flash speed are not interchangeable.</p>
+<h3>2. Successful upload, black screen</h3>
+<p>A firmware image could compile, flash and verify perfectly, yet the panel would remain completely black without a backlight. The serial console showed repeated watchdog resets. Getting an upload to succeed was evidently not the same as getting a working device.</p>
+<h3>3. Chasing the pixel clock</h3>
+<p>Once it booted, the text looked less crisp than it should. The lower portion of the display jumped by roughly twenty lines, with more noticeable tearing every so often. I tried pausing animations and tuning the RGB pixel clock in small increments. 15 MHz looked promising, until a cold reboot brought the problem back. A stable-looking screen for a few minutes simply wasn't enough.</p>
+<h3>4. Go back to something known to work</h3>
+<p>I restored the original factory firmware from a full flash backup. The factory splash, loading screen and LVGL 8 Widgets demo were all rock-solid, even while animating. That was the breakthrough: the hardware was capable of doing exactly what I wanted. Rather than keep guessing, I reproduced the manufacturer's example with its original dependencies and SDK patch.</p>
+</div>
+<div class="note"><strong>The fix was the complete, proven display stack, not a magic clock speed.</strong><p>The working vendor example uses a 21 MHz RGB pixel clock, double full-screen LVGL draw buffers and the vendor's 120 MHz PSRAM SDK overlay. Those are separate parts of the system, and the combination is what I validated.</p></div>
+<p>Once the factory-derived demo compiled and ran cleanly, I kept the display driver and buffer strategy intact and built the astronomy interface on top of it. No more screen bouncing, no more tearing. Finally, I had a sensible platform to develop against.</p>
+</section>
+<section id="features">
+<h2>What it does</h2>
+<p>The design brief became less about everything happening in the sky and more about what is worth looking at, where to look, and whether the weather will cooperate.</p>
+<h3>The live sky</h3>
+<p>The main screen combines a compass-oriented sky chart, observing conditions, a Tonight summary, the Sun and Moon, and local time. Stars and planets are labelled, and a configurable minimum elevation filters out objects too close to the horizon. The Sun and Moon panel gives their direction and elevation when suitably placed, lunar illumination and sunrise and sunset times.</p>
+<h3>Tonight: when and where to look</h3>
+<figure><img src="images/tonight.webp" alt="Tonight page showing a table of visible planets with best time, compass direction and altitude, and an upcoming meteor shower" loading="lazy"><figcaption>Tonight's observing list, with approximate times, directions and elevations, alongside the annual meteor-shower calendar.</figcaption></figure>
+<p>The Tonight page estimates when major celestial objects are best placed over the upcoming observing period. It also highlights relevant meteor showers and typical peak rates. This is a planning guide rather than a claim that every object is visible through clouds, or a prediction of a meteor storm.</p>
+<h3>Weather that's useful to an astronomer</h3>
+<figure><img src="images/forecast.webp" alt="Five-night observing forecast with cloud, wind, rain, temperatures and clear windows" loading="lazy"><figcaption>Five evenings of observing weather, including likely clear windows, cloud cover, wind and rain.</figcaption></figure>
+<p>Weather data from Open-Meteo gives the panel current cloud cover, temperature, humidity, dew point, wind and rain probability. The five-night view helps plan ahead, rather than just decide whether it is worth looking outside right now. It also gives an indication of when darkness and forecast clear conditions coincide. Clouds are not the same as atmospheric seeing, so this is not a guarantee of telescope performance.</p>
+<h3>A sky map for your actual windows</h3>
+<figure><img src="images/windows.webp" alt="Two charts showing the sky as seen through north-north-west and south-south-east facing windows" loading="lazy"><figcaption>Two configurable window aspects. The horizontal axis is the direction left to right, and the vertical axis is elevation.</figcaption></figure>
+<p>One of my favourite additions was prompted by the layout of my brother's flat, which has windows on different sides. A conventional sky chart is useful, but it doesn't immediately tell you which window to go to.</p>
+<p>Tap the sky panel and it splits into two views, each based on the direction the window faces. The web settings allow the aspect, horizontal viewing angle and elevation limits to be configured. The result is a rough guide to where a star or planet should appear when looking outward. It doesn't attempt to model nearby buildings, the window frame or other obstructions.</p>
+<h3>Look into the future</h3>
+<p>The Preview button opens an interactive timeline. Drag it forward in half-hour steps, for up to 24 hours, and watch the objects rise, move across the sky and set. Switch between the sky map and window views at the selected time. A Tonight shortcut finds the next dark slot, and Now returns to the current time.</p>
+<p>Seeing the transits move across the screen as I dragged the slider was one of those moments where the project suddenly felt like the thing I'd imagined. The preview changes the simulated sky, not the real clock or alarms.</p>
+<h3>Make it an appliance</h3>
+<p>I also added Wi-Fi onboarding via a temporary access point, a local web configuration interface, automatic dimming, touch-to-wake, automatic day and night colours, a manual red theme, and a daily alarm using the onboard buzzer with snooze and dismiss. I tested the alarm audibly and checked that touching the screen restored its active brightness. The network setup worked from Android, although I had to open the captive portal manually.</p>
+</section>
+<section id="inside">
+<h2>Under the bonnet</h2>
+<p>The ESP32-S3 is doing the work itself. Wi-Fi gets the time and weather; the sky positions are calculated locally from the observer's coordinates and time. The application updates the LVGL interface as values change. This isn't a web page being streamed from a server to a screen.</p>
+<p>The astronomy is intentionally approximate. Solar and lunar calculations, low-precision planetary positions and a small bright-star catalogue are converted into local altitude and azimuth. The same calculations can be applied at a future time for the preview and observing planner. Network fetches are kept separate from the display loop, with status indicators to distinguish missing data from genuine observing conditions. Settings are persisted on the device.</p>
+<p>Azimuth is the compass direction (north is 0°, east 90°, south 180°), and altitude is how far above the horizon to look. The window view uses those coordinates relative to each window's orientation. The object filter applies minimum altitude and darkness rules; the clouds are reported separately, so a plotted object is geometrically placed rather than necessarily visible with the naked eye.</p>
+<h3>The known-good development environment</h3>
+<table><thead><tr><th scope="col">Component</th><th scope="col">Working version / configuration</th></tr></thead><tbody>
+<tr><td>Board</td><td>CrowPanel Advance 7 (DIS02170A v1.4)</td></tr>
+<tr><td>Build tool</td><td>Arduino CLI 1.0.4 on Windows</td></tr>
+<tr><td>ESP32 Arduino core</td><td>3.0.2 with Elecrow's 120 MHz PSRAM overlay</td></tr>
+<tr><td>Graphics</td><td>LVGL 8.3.3 · LovyanGFX 1.1.16</td></tr>
+<tr><td>Data parsing</td><td>ArduinoJson 7.4.2</td></tr>
+<tr><td>Display configuration</td><td>21 MHz RGB PCLK · two full-screen LVGL draw buffers</td></tr>
+</tbody></table>
+<p style="margin-top:18px">The 0.2 dashboard build used around 1.64 MB of application storage, about 52% of its 3 MB application partition. The larger screen doesn't mean unlimited resources, but the extra memory and the stable configuration gave us room to grow.</p>
+<p>A key outcome was documenting and pinning the development environment in Git, with a known-good baseline, exact dependency versions, the vendor patch checksum, PowerShell setup/build helpers and flashing and recovery instructions. The manual recipe has been tested; the convenience setup script is intended to help reproduce it on a fresh Windows PC. The aim is that someone else can pick up the project without repeating the same battle.</p>
+</section>
+<section id="case">
+<h2>The other battle: the enclosure</h2>
+<p>Having ordered a lovely display, I wanted a case that made it feel like an actual object for the home. I chose a mid-brown, almost copper-coloured front bezel and a warm off-white back. The interface was subsequently restyled with a lighter daytime palette and warm, dark nighttime colours to suit the enclosure.</p>
+<p>It turns out that a 7-inch CrowPanel is not necessarily the same as another 7-inch CrowPanel. The first case I printed was for a different board revision: the holes didn't line up and there were cut-outs for accessories that my board didn't have. A second design explicitly targeted the Advance v1.4. It was very tight, particularly around the USB connector.</p>
+<p>After some deburring and a rather unsuccessful session with a Dremel, the middle plate finally finished printing. It helped get the display seated, and I managed a snug fit. For another build I'd adjust the clearances rather than force it. I still need a few suitable M3 screws to finish securing it, but it looks very close to what I had in mind.</p>
+<div class="pair"><figure><img src="images/front.webp" alt="Printed copper-brown front bezel surrounding the unlit screen" loading="lazy"><figcaption>The warm brown front bezel.</figcaption></figure><figure><img src="images/rear.webp" alt="Warm off-white rear plate with honeycomb pattern and openings for reset and boot" loading="lazy"><figcaption>The off-white back plate.</figcaption></figure></div>
+<p>The enclosure is a community design for the <a href="https://makerworld.com/en/models/3132269-case-for-crowpanel-7-advanced-version-1-4">CrowPanel 7 Advanced v1.4</a>, not my own CAD work. A custom click-together case may be worth revisiting in the future.</p>
+</section>
+<section id="next">
+<h2>Ready for its next owner</h2>
+<p>This is very much a working project rather than a finished commercial product. The most important features have been tested on the actual hardware: the display is clean and stable, the Wi-Fi onboarding works, location changes recalculate the sky and local time, changing the elevation threshold filters the map, the forecasts load, the timeline works, and the buzzer alarm can be snoozed.</p>
+<p>Aircraft and ISS tracking have deliberately been left for later. Other opportunities include better astronomical events, more object selection, improved label placement and refining the enclosure. There is plenty of scope to take it further without losing the simplicity of the main screen.</p>
+<p>My brother's birthday is the reason I wanted to get it to this point. Rather than just handing over a gadget, I wanted him to have the option of carrying on developing it. The private repository includes a developer handover and the original stable build as a reference. He can make it his own.</p>
+<div class="note"><p><strong>What I'd do differently next time:</strong> start with the manufacturer's known-good demo and pin the exact versions before adding a single application feature. And print a small test section of the enclosure before committing to the whole case!</p></div>
+<p>It's been a rewarding few days. What started with a cheap little ESP32 screen has ended up as a personalised, interactive window onto the night sky.</p>
+<h3>Resources and acknowledgements</h3>
+<ul class="links"><li><a href="https://github.com/JamesDavid/Overhead">Original Overhead project</a> — the inspiration and starting point.</li><li><a href="https://github.com/Elecrow-RD/CrowPanel-Advance-7-HMI-ESP32-S3-AI-Powered-IPS-Touch-Screen-800x480">Elecrow CrowPanel Advance 7</a> — vendor examples and hardware resources.</li><li><a href="https://lvgl.io/">LVGL</a> and <a href="https://github.com/lovyan03/LovyanGFX">LovyanGFX</a> — display and graphics libraries.</li><li><a href="https://open-meteo.com/">Open-Meteo</a> — weather forecasts.</li><li><a href="https://makerworld.com/en/models/3132269-case-for-crowpanel-7-advanced-version-1-4">CrowPanel Advance v1.4 enclosure</a> — community 3D print design.</li></ul>
+</section>
+</article>
+<a class="back" href="../">← Back to Projects</a>
+</main>
+<footer class="footer">gsinet.co.uk · Projects, experiments &amp; useful things.</footer>
+</body></html>
